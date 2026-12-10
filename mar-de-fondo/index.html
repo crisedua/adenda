@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mar de Fondo cocina de caleta</title>
+<meta name="claude:search" content="Sitio conceptual en español de Mar de Fondo, un restaurante ficticio de pescados y mariscos en un cerro de Valparaíso. Al hacer scroll los ingredientes vuelan desde los bordes y arman un ceviche en el plato, un círculo amarillo limón cubre la pantalla, el cocinero aparece delante de un anillo de texto que gira, y los platos de la pizarra se apilan como cartas. Demo de landing de restaurante con animación de scroll, en verde mar, limón y tomate sobre fondo claro.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=DM+Sans:wght@400;500;600&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <a class="brand" href="#top" aria-label="Mar de Fondo, volver al inicio">Mar de Fondo</a>
+  <nav class="nav-links" aria-label="Secciones">
+    <a href="#cocinero">El cocinero</a>
+    <a href="#pizarra">La pizarra</a>
+    <a href="#terraza">La terraza</a>
+  </nav>
+  <a class="btn btn-small" href="#reserva">Reservar mesa</a>
+</header>
+
+<main>
+
+<!-- 1. HERO: el ceviche se arma con el scroll -->
+<section class="hero" aria-label="Introducción">
+  <div class="hero-stage" data-stage="34">
+    <div class="hero-copy">
+      <p class="eyebrow">Cerro Alegre, Valparaíso · cocina de caleta</p>
+      <h1>Del bote a tu mesa en <em>cuatro horas.</em></h1>
+      <p class="lede">Compramos en la caleta El Membrillo a las nueve y servimos a la una. Baja y mira cómo se arma el ceviche de hoy.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#reserva">Reservar mesa</a>
+        <a class="link" href="#pizarra">Ver la pizarra</a>
+      </div>
+    </div>
+
+    <div class="plate-box">
+      <div class="ing i-plate"><img src="assets/plato.webp" alt="Plato de cerámica" width="800" height="820"></div>
+      <div class="ing i-ceviche" data-depth="0.6"><img src="assets/ceviche.webp" alt="Ceviche de reineta" width="507" height="511"></div>
+      <div class="ing i-cil2" data-depth="1.8"><img src="assets/cilantro.webp" alt="" width="420" height="514"></div>
+      <div class="ing i-lim1" data-depth="1.2"><img src="assets/limon.webp" alt="" width="360" height="370"></div>
+      <div class="ing i-lim2" data-depth="2.2"><img src="assets/limon.webp" alt="" width="360" height="370"></div>
+      <div class="ing i-cil1" data-depth="1.5"><img src="assets/cilantro.webp" alt="" width="420" height="514"></div>
+      <div class="ing i-aji" data-depth="2.6"><img src="assets/aji.webp" alt="" width="420" height="415"></div>
+      <p class="note">reineta de hoy,<br>limón de Pica<br>y ají cacho de cabra</p>
+    </div>
+
+    <p class="scroll-cue" aria-hidden="true"><i></i>Baja para armarlo</p>
+    <div class="hero-lemon"></div>
+  </div>
+</section>
+
+<!-- 2. FRASE sobre limón -->
+<section class="statement" aria-label="Cómo trabajamos">
+  <p class="reveal">Abrimos cuando llegan los botes y cerramos cuando se acaba el pescado. Por eso la carta entera <em>cabe en una pizarra.</em></p>
+  <dl class="stats" data-rise>
+    <div><dt>horas del bote a la mesa</dt><dd><span data-count="4">4</span></dd></div>
+    <div><dt>mesas, todas con vista</dt><dd><span data-count="11">11</span></dd></div>
+    <div><dt>años en el mismo cerro</dt><dd><span data-count="31">31</span></dd></div>
+  </dl>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>reineta</span><i></i><span>machas</span><i></i><span>congrio</span><i></i><span>locos</span><i></i><span>jaiba</span><i></i><span>reineta</span><i></i><span>machas</span><i></i><span>congrio</span><i></i><span>locos</span><i></i><span>jaiba</span><i></i>
+  </div>
+</div>
+
+<!-- 3. EL COCINERO: persona delante de un anillo de texto que gira -->
+<section class="cook" id="cocinero" aria-label="El cocinero">
+  <div class="cook-scene" data-stage="30">
+    <div class="sun" data-depth="0.4"></div>
+    <svg class="ring" viewBox="0 0 500 500" aria-hidden="true" data-depth="0.8">
+      <defs><path id="ringPath" d="M250,250 m-205,0 a205,205 0 1,1 410,0 a205,205 0 1,1 -410,0"/></defs>
+      <text><textPath href="#ringPath" textLength="1280">LUCHO ARAYA · COCINA EN ESTE CERRO DESDE 1994 · LUCHO ARAYA · COCINA EN ESTE CERRO DESDE 1994 · </textPath></text>
+    </svg>
+    <div class="cook-person" data-depth="1.6"><img src="assets/chef.webp" alt="Lucho Araya, cocinero, riendo con medio limón en la mano" width="848" height="999" loading="lazy"></div>
+    <p class="scribble s1" data-depth="2.4">el limón se exprime<br>al último, nunca antes</p>
+    <p class="scribble s2" data-depth="2">"si el pescado no llegó hoy,<br>no está en la pizarra"</p>
+  </div>
+  <div class="cook-copy" data-rise>
+    <p class="eyebrow">El cocinero</p>
+    <h2>Don Lucho <em>no congela nada.</em></h2>
+    <p>Lucho Araya empezó a los diecinueve limpiando pescado en la caleta. Hoy compra a los mismos tres botes de siempre y cocina con lo que traigan.</p>
+    <p>Mueve el cursor sobre la foto: el anillo pasa por detrás de él.</p>
+  </div>
+</section>
+
+<!-- 4. LA PIZARRA: platos que se apilan -->
+<section class="board" id="pizarra" aria-label="La pizarra de hoy">
+  <header class="section-head" data-rise>
+    <p class="eyebrow">La pizarra</p>
+    <h2>Hoy hay <em>cuatro platos.</em></h2>
+    <p>Mañana pueden ser otros. Los precios son por plato, en pesos.</p>
+  </header>
+  <div class="stack">
+    <article class="dish" style="--i:0">
+      <figure><img src="assets/ceviche-plato.webp" alt="Ceviche de reineta servido" width="800" height="820" loading="lazy"></figure>
+      <div><span class="tag">El de siempre</span><h3>Ceviche de reineta</h3><p>Reineta en cubos, cebolla morada, cilantro y limón de Pica. Se arma cuando lo pides.</p><p class="price">$12.900</p></div>
+    </article>
+    <article class="dish" style="--i:1">
+      <figure><img src="assets/pescado.webp" alt="Pescado entero a la plancha con limones tatemados" width="896" height="1120" loading="lazy"></figure>
+      <div><span class="tag">Para dos</span><h3>Pescado de roca a la plancha</h3><p>Entero, con papas nativas y limón tatemado. Hoy es vieja; ayer fue rollizo.</p><p class="price">$16.500</p></div>
+    </article>
+    <article class="dish" style="--i:2">
+      <figure><img src="assets/machas.webp" alt="Machas a la parmesana gratinadas" width="896" height="1120" loading="lazy"></figure>
+      <div><span class="tag">Sale en 6 minutos</span><h3>Machas a la parmesana</h3><p>Ocho machas, mantequilla, un chorrito de vino blanco y queso gratinado al horno.</p><p class="price">$13.900</p></div>
+    </article>
+    <article class="dish" style="--i:3">
+      <figure><img src="assets/tarta.webp" alt="Tarta de limón con merengue tostado" width="896" height="1120" loading="lazy"></figure>
+      <div><span class="tag">Lo hace la Nena</span><h3>Tarta de limón de Pica</h3><p>Merengue tostado con soplete en la mesa. Se acaba temprano los domingos.</p><p class="price">$6.200</p></div>
+    </article>
+  </div>
+</section>
+
+<!-- 5. LA TERRAZA + RESERVA -->
+<section class="terrace" id="terraza" aria-label="La terraza y reservas">
+  <div class="terrace-photo" data-speed-box>
+    <img src="assets/terraza.webp" alt="Terraza del restaurante con mesas blancas y vista a la bahía de Valparaíso" width="1344" height="752" loading="lazy" data-speed="1">
+    <svg class="badge" viewBox="0 0 200 200" aria-hidden="true">
+      <defs><path id="badgePath" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
+      <circle cx="100" cy="100" r="98"/>
+      <text><textPath href="#badgePath" textLength="458">ONCE MESAS · TODAS CON VISTA · ONCE MESAS · TODAS CON VISTA · </textPath></text>
+    </svg>
+  </div>
+  <div class="reserve" id="reserva" data-rise>
+    <h2>Tu mesa <em>mira a la bahía.</em></h2>
+    <p>Martes a domingo, de 13:00 hasta que se acabe el pescado. Los sábados conviene reservar con dos días.</p>
+    <a class="btn btn-big magnetic" href="#top">Reservar mesa</a>
+    <p class="hand">o llámanos: +56 32 555 0177</p>
+  </div>
+  <footer class="foot">
+    <span>Mar de Fondo · Pasaje Gálvez 21, Cerro Alegre, Valparaíso</span>
+    <span>Sitio conceptual. El restaurante, las personas y los precios son ficticios.</span>
+  </footer>
+</section>
+
+</main>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

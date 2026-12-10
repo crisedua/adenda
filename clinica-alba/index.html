@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clínica Alba odontología</title>
+<meta name="claude:search" content="Sitio conceptual en español de Clínica Alba, una clínica dental ficticia en Providencia, Santiago. Una página tranquila en lila, menta y durazno con manchas de color que se mueven suavemente, la doctora recortada dentro de un arco con tarjetas flotantes, tratamientos que se abren como un acordeón de fotos, una línea de tiempo de la primera visita que se dibuja al hacer scroll y un selector de día y hora. Demo de landing de clínica con animación de scroll y profundidad.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <a class="brand" href="#top" aria-label="Clínica Alba, volver al inicio"><i></i>alba</a>
+  <nav class="nav-links" aria-label="Secciones">
+    <a href="#tratamientos">Tratamientos</a>
+    <a href="#visita">Primera visita</a>
+    <a href="#equipo">La clínica</a>
+  </nav>
+  <a class="btn btn-small" href="#hora">Pedir hora</a>
+</header>
+
+<main>
+
+<!-- 1. HERO: la doctora dentro de un arco, con capas flotantes -->
+<section class="hero" data-stage="30" aria-label="Introducción">
+  <div class="blob b-lilac" data-depth="0.5"></div>
+  <div class="blob b-mint" data-depth="0.9"></div>
+  <div class="blob b-peach" data-depth="0.7"></div>
+
+  <div class="hero-copy">
+    <p class="eyebrow">Odontología en Providencia · desde 2010</p>
+    <h1>El dentista al que <em>sí quieres volver.</em></h1>
+    <p class="lede">Primero conversamos, sin sillón. Después te mostramos el plan y el precio por escrito. Recién ahí decides.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#hora">Pedir hora</a>
+      <a class="link" href="#visita">Cómo es la primera visita</a>
+    </div>
+    <ul class="trust">
+      <li><b>40 min</b> primera visita</li>
+      <li><b>$0</b> la evaluación</li>
+      <li><b>4</b> especialistas</li>
+    </ul>
+  </div>
+
+  <div class="arch-wrap">
+    <div class="arch" data-depth="0.5">
+      <div class="arch-bg"></div>
+      <img src="assets/doctora.webp" alt="Dra. Antonia Vidal, odontóloga, sonriendo con los brazos cruzados" width="558" height="994">
+    </div>
+    <svg class="orbit" viewBox="0 0 200 200" aria-hidden="true" data-depth="1.2">
+      <defs><path id="orbitPath" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs>
+      <circle cx="100" cy="100" r="98"/>
+      <text><textPath href="#orbitPath" textLength="496">EVALUACIÓN SIN COSTO · EVALUACIÓN SIN COSTO · </textPath></text>
+    </svg>
+    <div class="float f-name" data-depth="1.8"><b>Dra. Antonia Vidal</b><span>Odontóloga · directora clínica</span></div>
+    <div class="float f-slot" data-depth="2.6"><i></i><span>Próxima hora libre</span><b>hoy, 16:30</b></div>
+  </div>
+</section>
+
+<!-- 2. FRASE -->
+<section class="statement" aria-label="Nuestra forma de atender">
+  <p class="reveal">Casi todos postergan al dentista por lo mismo: miedo al dolor y miedo a la cuenta. Aquí partimos por <em>quitarte los dos.</em></p>
+  <dl class="stats" data-rise>
+    <div><dt>pacientes atendidos</dt><dd><span data-count="9400">9.400</span></dd></div>
+    <div><dt>años en el mismo edificio</dt><dd><span data-count="15">15</span></dd></div>
+    <div><dt>minutos de espera promedio</dt><dd><span data-count="6">6</span></dd></div>
+  </dl>
+</section>
+
+<!-- 3. TRATAMIENTOS: acordeón de fotos -->
+<section class="treats-sec" id="tratamientos" aria-label="Tratamientos">
+  <header class="section-head" data-rise>
+    <p class="eyebrow">Tratamientos</p>
+    <h2>Lo que <em>hacemos bien.</em></h2>
+    <p>Pasa el cursor o toca una foto para abrirla.</p>
+  </header>
+  <div class="treats">
+    <button type="button" class="treat is-open" aria-expanded="true">
+      <img src="assets/box.webp" alt="" width="896" height="1120" loading="lazy">
+      <span class="treat-body"><span class="num">01</span><span class="name">Limpieza y control</span><span class="more">Limpieza con ultrasonido, revisión completa y radiografía digital. Cada seis meses, en 40 minutos. <b>Desde $35.000</b></span></span>
+    </button>
+    <button type="button" class="treat" aria-expanded="false">
+      <img src="assets/alineadores.webp" alt="" width="896" height="1120" loading="lazy">
+      <span class="treat-body"><span class="num">02</span><span class="name">Alineadores invisibles</span><span class="more">Ordenamos tus dientes sin frenillos. Ves el resultado en 3D antes de empezar. <b>Desde $89.000 al mes</b></span></span>
+    </button>
+    <button type="button" class="treat" aria-expanded="false">
+      <img src="assets/paciente-3.webp" alt="" width="896" height="1120" loading="lazy">
+      <span class="treat-body"><span class="num">03</span><span class="name">Niños</span><span class="more">La primera visita es un juego: conocen el sillón, eligen un peluche y nadie los apura. <b>Control desde $28.000</b></span></span>
+    </button>
+    <button type="button" class="treat" aria-expanded="false">
+      <img src="assets/paciente-1.webp" alt="" width="896" height="1120" loading="lazy">
+      <span class="treat-body"><span class="num">04</span><span class="name">Implantes</span><span class="more">Cirugía guiada por computador y sedación consciente si la prefieres. Vuelves a morder una manzana. <b>Plan en cuotas</b></span></span>
+    </button>
+  </div>
+</section>
+
+<!-- 4. PRIMERA VISITA: línea que se dibuja -->
+<section class="visit" id="visita" aria-label="La primera visita, minuto a minuto">
+  <header class="visit-head">
+    <p class="eyebrow">Primera visita</p>
+    <h2>Cuarenta minutos, <em>sin sorpresas.</em></h2>
+    <p>Esto es lo que pasa desde que entras hasta que te vas.</p>
+    <img src="assets/recepcion.webp" alt="Recepción luminosa de la clínica" width="1344" height="752" loading="lazy">
+  </header>
+  <ol class="steps">
+    <li class="line" aria-hidden="true"><i></i></li>
+    <li class="step"><span class="min">0′</span><h3>Conversamos</h3><p>En una sala con sillones normales. Nos cuentas qué te molesta y qué te da miedo.</p></li>
+    <li class="step"><span class="min">10′</span><h3>Miramos</h3><p>Revisión y radiografía digital, con un 80 % menos de radiación que una tradicional.</p></li>
+    <li class="step"><span class="min">25′</span><h3>Te mostramos el plan</h3><p>En pantalla, diente por diente, con el precio total por escrito. Sin letra chica.</p></li>
+    <li class="step"><span class="min">40′</span><h3>Decides tú</h3><p>Te vas con el presupuesto en la mano. Si quieres seguir, eliges la hora ahí mismo.</p></li>
+  </ol>
+</section>
+
+<!-- 5. LA CLÍNICA: collage con profundidad -->
+<section class="team" id="equipo" aria-label="La clínica y sus pacientes">
+  <div class="collage" data-speed-box>
+    <figure class="c1" data-speed="0.6"><img src="assets/paciente-1.webp" alt="Paciente de la clínica riendo" width="896" height="1120" loading="lazy"><figcaption>Marta, 64 · implantes</figcaption></figure>
+    <figure class="c2" data-speed="2.2"><img src="assets/paciente-2.webp" alt="Paciente joven sonriendo" width="896" height="1120" loading="lazy"><figcaption>Diego, 24 · alineadores</figcaption></figure>
+    <figure class="c3" data-speed="-1"><img src="assets/paciente-3.webp" alt="Niña sonriendo en el sillón dental con un peluche" width="896" height="1120" loading="lazy"><figcaption>Emilia, 9 · control</figcaption></figure>
+  </div>
+  <div class="team-copy" data-rise>
+    <p class="eyebrow">La clínica</p>
+    <h2>Gente que <em>volvió.</em></h2>
+    <p>Siete de cada diez pacientes nuevos llegan porque alguien de su familia ya se atiende acá. Es la única publicidad que nos importa.</p>
+  </div>
+</section>
+
+<!-- 6. PEDIR HORA: selector de día y hora -->
+<section class="book" id="hora" aria-label="Pedir hora">
+  <div class="blob b-mint2"></div>
+  <div class="blob b-peach2"></div>
+  <div class="book-card">
+    <h2>Elige tu <em>hora.</em></h2>
+    <p>La evaluación no tiene costo y no te compromete a nada.</p>
+    <div class="picker">
+      <p class="picker-label" id="dayLabel">Día</p>
+      <div class="chips" role="group" aria-labelledby="dayLabel" data-pick="day">
+        <button type="button" aria-pressed="true" data-v="lunes">Lun</button>
+        <button type="button" aria-pressed="false" data-v="martes">Mar</button>
+        <button type="button" aria-pressed="false" data-v="miércoles">Mié</button>
+        <button type="button" aria-pressed="false" data-v="jueves">Jue</button>
+        <button type="button" aria-pressed="false" data-v="viernes">Vie</button>
+      </div>
+      <p class="picker-label" id="hourLabel">Hora</p>
+      <div class="chips" role="group" aria-labelledby="hourLabel" data-pick="hour">
+        <button type="button" aria-pressed="false" data-v="09:00">09:00</button>
+        <button type="button" aria-pressed="true" data-v="10:30">10:30</button>
+        <button type="button" aria-pressed="false" data-v="12:00">12:00</button>
+        <button type="button" aria-pressed="false" data-v="16:30">16:30</button>
+        <button type="button" aria-pressed="false" data-v="18:00">18:00</button>
+      </div>
+    </div>
+    <button type="button" class="btn btn-big magnetic" id="bookBtn">Reservar lunes, 10:30</button>
+    <p class="book-note" id="bookNote" role="status">Av. Providencia 1650, piso 4 · +56 2 5555 0136</p>
+  </div>
+  <footer class="foot">
+    <span>Clínica Alba · Av. Providencia 1650, Santiago</span>
+    <span>Sitio conceptual. La clínica, las personas y los precios son ficticios.</span>
+  </footer>
+</section>
+
+</main>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

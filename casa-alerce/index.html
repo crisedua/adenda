@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa Alerce Puerto Varas</title>
+<meta name="claude:search" content="Sitio conceptual en español de una propiedad en venta: Casa Alerce, una casa de madera frente al lago Llanquihue y el volcán Osorno en Puerto Varas. La foto de la casa se abre de un marco a pantalla completa al hacer scroll, hay un recorrido horizontal pieza por pieza con un plano que se ilumina, un comparador deslizable de día y atardecer, y la ficha con el corredor. Demo de landing inmobiliaria con animación de scroll, en verde bosque y mostaza sobre fondo claro.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Albert+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <a class="brand" href="#top" aria-label="Casa Alerce, volver al inicio">Casa Alerce</a>
+  <nav class="nav-links" aria-label="Secciones">
+    <a href="#recorrido">Recorrido</a>
+    <a href="#luz">Día y tarde</a>
+    <a href="#ficha">Ficha</a>
+  </nav>
+  <a class="btn btn-small" href="#visita">Agendar visita</a>
+</header>
+
+<main>
+
+<!-- 1. HERO: la foto se abre del marco a pantalla completa -->
+<section class="hero" aria-label="Introducción">
+  <div class="hero-stage" data-stage="26">
+    <div class="hero-copy">
+      <p class="eyebrow">En venta · Puerto Varas, Región de Los Lagos</p>
+      <h1>Despierta frente <em>al volcán.</em></h1>
+      <p class="lede">186 m² de alerce y vidrio sobre media hectárea, a doce minutos del centro y a cien pasos del lago Llanquihue.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#visita">Agendar una visita</a>
+        <span class="price"><small>Precio</small> UF 18.900</span>
+      </div>
+    </div>
+
+    <div class="frame">
+      <img src="assets/casa-dia.webp" alt="Casa Alerce: casa de madera con ventanales, lago y volcán nevado al fondo" width="1344" height="752">
+      <ul class="spots" aria-label="Detalles de la casa">
+        <li style="left:20%;top:70%">Terraza de 42 m²</li>
+        <li style="left:50%;top:50%">Ventanales termopanel</li>
+        <li style="left:58%;top:22%">Vista al volcán Osorno</li>
+      </ul>
+    </div>
+
+    <div class="agent" data-depth="1.6">
+      <img src="assets/agente.webp" alt="Tomás Rivas, corredor de propiedades, con las llaves de la casa" width="812" height="975">
+    </div>
+    <p class="agent-tag" data-depth="2.4"><b>Tomás Rivas</b> te la muestra el sábado</p>
+    <p class="scroll-cue" aria-hidden="true"><i></i>Baja para entrar</p>
+  </div>
+</section>
+
+<!-- 2. FRASE -->
+<section class="statement" aria-label="La casa en una frase">
+  <p class="reveal">Una sola planta, toda la casa mira al agua. La estufa a leña calienta el living en veinte minutos <em>y el volcán hace el resto.</em></p>
+  <dl class="stats" data-rise>
+    <div><dt>m² construidos</dt><dd><span data-count="186">186</span></dd></div>
+    <div><dt>m² de terreno</dt><dd><span data-count="5000">5.000</span></dd></div>
+    <div><dt>dormitorios</dt><dd><span data-count="3">3</span></dd></div>
+    <div><dt>minutos al centro</dt><dd><span data-count="12">12</span></dd></div>
+  </dl>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>orilla de lago</span><i></i><span>leña y lana</span><i></i><span>vista al Osorno</span><i></i><span>orilla de lago</span><i></i><span>leña y lana</span><i></i><span>vista al Osorno</span><i></i>
+  </div>
+</div>
+
+<!-- 3. RECORRIDO: pieza por pieza, con el plano que se ilumina -->
+<section class="tour" id="recorrido" data-hscroll aria-label="Recorrido pieza por pieza">
+  <div class="tour-stage">
+    <div class="h-track">
+      <header class="panel panel-intro">
+        <p class="eyebrow">Recorrido</p>
+        <h2>Pieza <em>por pieza.</em></h2>
+        <p>Sigue bajando y la casa pasa hacia el lado. El plano de la esquina te dice dónde estás parado.</p>
+      </header>
+
+      <article class="panel" data-room="living">
+        <figure><img src="assets/living.webp" alt="Living con estufa a leña y ventanales al lago" width="1168" height="880" loading="lazy"></figure>
+        <div class="panel-text"><span class="m2">48 m²</span><h3>Living</h3><p>Cielo a 4,2 metros, estufa a leña y ventanal de muro a muro. El sofá mira al Osorno.</p></div>
+      </article>
+      <article class="panel" data-room="cocina">
+        <figure><img src="assets/cocina.webp" alt="Cocina abierta con isla de piedra blanca" width="1168" height="880" loading="lazy"></figure>
+        <div class="panel-text"><span class="m2">22 m²</span><h3>Cocina</h3><p>Isla de cuarzo para tres, cocina a gas de seis platos y despensa con salida al huerto.</p></div>
+      </article>
+      <article class="panel" data-room="dormitorio">
+        <figure><img src="assets/dormitorio.webp" alt="Dormitorio principal con vista al lago y al volcán" width="1168" height="880" loading="lazy"></figure>
+        <div class="panel-text"><span class="m2">26 m²</span><h3>Dormitorio principal</h3><p>En suite, con walk-in closet y una ventana a la altura de la cama para ver amanecer sin levantarse.</p></div>
+      </article>
+      <article class="panel" data-room="terraza">
+        <figure><img src="assets/terraza.webp" alt="Terraza de madera con tinaja caliente frente al lago" width="1168" height="880" loading="lazy"></figure>
+        <div class="panel-text"><span class="m2">42 m²</span><h3>Terraza</h3><p>Deck de pino impregnado con tinaja caliente a leña. Capacidad comprobada: seis adultos y una tabla de quesos.</p></div>
+      </article>
+    </div>
+
+    <aside class="plan" aria-label="Plano de la casa">
+      <svg viewBox="0 0 240 150" role="img" aria-label="Plano de planta">
+        <rect class="room" data-plan="terraza" x="6" y="96" width="228" height="48" rx="3"/>
+        <rect class="room" data-plan="living" x="6" y="6" width="96" height="86" rx="3"/>
+        <rect class="room" data-plan="cocina" x="106" y="6" width="52" height="86" rx="3"/>
+        <rect class="room" data-plan="dormitorio" x="162" y="6" width="72" height="52" rx="3"/>
+        <rect class="room room-off" x="162" y="62" width="34" height="30" rx="3"/>
+        <rect class="room room-off" x="200" y="62" width="34" height="30" rx="3"/>
+        <text x="54" y="52">Living</text><text x="132" y="52">Cocina</text><text x="198" y="35">Dorm.</text><text x="120" y="124">Terraza</text>
+      </svg>
+      <p><span id="planName">Living</span><small>N ↑ · escala 1:200</small></p>
+    </aside>
+    <div class="h-bar"><i></i></div>
+  </div>
+</section>
+
+<!-- 4. DÍA Y TARDE: comparador deslizable -->
+<section class="daynight" id="luz" aria-label="La casa de día y al atardecer">
+  <header class="section-head" data-rise>
+    <p class="eyebrow">Día y tarde</p>
+    <h2>La misma casa, <em>seis horas después.</em></h2>
+    <p>Arrastra la línea para pasar del mediodía al atardecer.</p>
+  </header>
+  <div class="compare" style="--pos:50%">
+    <img src="assets/casa-dia.webp" alt="La casa a mediodía" width="1344" height="752" loading="lazy">
+    <div class="compare-top"><img src="assets/casa-tarde.webp" alt="La casa al atardecer, con las luces encendidas" width="1344" height="752" loading="lazy"></div>
+    <span class="compare-label l-left">19:40</span>
+    <span class="compare-label l-right">13:30</span>
+    <div class="compare-handle" aria-hidden="true"><i></i></div>
+    <input type="range" id="compareRange" min="0" max="100" value="50" aria-label="Posición del comparador entre atardecer y mediodía">
+  </div>
+</section>
+
+<!-- 5. FICHA + CORREDOR -->
+<section class="sheet" id="ficha" aria-label="Ficha de la propiedad">
+  <header class="section-head" data-rise>
+    <p class="eyebrow">Ficha</p>
+    <h2>Los datos, <em>sin letra chica.</em></h2>
+  </header>
+  <div class="sheet-grid">
+    <dl class="facts" data-rise>
+      <div><dt>Precio</dt><dd>UF 18.900</dd></div>
+      <div><dt>Construido</dt><dd>186 m²</dd></div>
+      <div><dt>Terreno</dt><dd>5.000 m²</dd></div>
+      <div><dt>Dormitorios · baños</dt><dd>3 · 3</dd></div>
+      <div><dt>Calefacción</dt><dd>Leña + piso radiante</dd></div>
+      <div><dt>Agua · luz</dt><dd>Pozo profundo · empalme trifásico</dd></div>
+      <div><dt>Año</dt><dd>2021</dd></div>
+      <div><dt>Contribuciones</dt><dd>$412.000 por trimestre</dd></div>
+    </dl>
+
+    <article class="tilt agent-card" id="visita">
+      <div class="card-in">
+        <img class="agent-photo" src="assets/agente.webp" alt="Tomás Rivas" width="812" height="975" loading="lazy">
+        <p class="eyebrow">Tu corredor</p>
+        <h3>Tomás Rivas</h3>
+        <p>Catorce años vendiendo casas en la cuenca del Llanquihue. Responde el mismo día.</p>
+        <p class="mono">+56 9 5555 0142<br>tomas@casaalerce.example</p>
+        <a class="btn magnetic" href="#top">Agendar visita</a>
+      </div>
+    </article>
+  </div>
+  <footer class="foot">
+    <span>Casa Alerce · Camino a Ensenada km 14, Puerto Varas</span>
+    <span>Sitio conceptual. La propiedad, el corredor y los precios son ficticios.</span>
+  </footer>
+</section>
+
+</main>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
