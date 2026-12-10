@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nimbo balloon flights</title>
+<meta name="claude:search" content="Sitio conceptual en español de Nimbo, una empresa ficticia de vuelos en globo al amanecer en el desierto de Atacama. Una página luminosa en tonos celestes con parallax por capas, una persona recortada delante de letras gigantes, un altímetro lateral que sube al hacer scroll, una línea de tiempo horizontal de la mañana, un selector de luz y tarjetas de precios que se inclinan. Demo de landing page con animación de scroll y efectos de profundidad.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Figtree:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <a class="brand" href="#top" aria-label="Nimbo, volver al inicio">nimbo<span>°</span></a>
+  <nav class="nav-links" aria-label="Secciones">
+    <a href="#morning">La mañana</a>
+    <a href="#light">La luz</a>
+    <a href="#flights">Vuelos</a>
+  </nav>
+  <a class="btn btn-small" href="#book">Reservar</a>
+</header>
+
+<aside class="alt" aria-hidden="true">
+  <div class="alt-rule"><i class="alt-mark"></i></div>
+  <div class="alt-read"><small>ALT</small><b id="altValue">0000</b><small>m</small></div>
+</aside>
+
+<main>
+
+<!-- 1. HERO: cielo por capas que se atraviesa al hacer scroll -->
+<section class="hero" aria-label="Introducción">
+  <div class="hero-stage">
+    <div class="layer l-sky" data-depth="0.15"><div class="in"></div></div>
+    <div class="layer l-sun" data-depth="0.25"><div class="in"></div></div>
+    <div class="layer l-far" data-depth="0.4"><div class="in"><img src="assets/balloon.webp" alt="" width="700" height="1033"></div></div>
+    <div class="layer l-word" data-depth="0.6" aria-hidden="true"><div class="in"><span>N</span><span>I</span><span>M</span><span>B</span><span>O</span></div></div>
+    <div class="layer l-mid" data-depth="0.9"><div class="in"><img src="assets/balloon.webp" alt="Globo aerostático a rayas" width="700" height="1033"></div></div>
+    <div class="layer l-person" data-depth="1.5"><div class="in"><img src="assets/person.webp" alt="Una pasajera mira el cielo con la bufanda al viento" width="843" height="1062"></div></div>
+    <div class="layer l-clouds" data-depth="2.2"><div class="in"></div></div>
+    <div class="hero-white"></div>
+
+    <div class="hero-copy">
+      <p class="eyebrow">San Pedro de Atacama · 2.400 m sobre el nivel del mar</p>
+      <h1>Flota sobre el desierto con la <em>primera luz.</em></h1>
+      <p class="lede">Setenta y cinco minutos de silencio en una canasta de mimbre, a 1.200 metros sobre la cordillera de la Sal, mientras los volcanes se tiñen de rosado.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#flights">Ver los vuelos</a>
+        <a class="link" href="#morning">Cómo es la mañana</a>
+      </div>
+    </div>
+
+    <ul class="chips" aria-label="Datos del vuelo">
+      <li><b>06:10</b> despegue</li>
+      <li><b>8</b> pasajeros por canasta</li>
+      <li><b>4 km/h</b> de deriva promedio</li>
+    </ul>
+    <p class="scroll-cue" aria-hidden="true"><i></i>Baja para subir</p>
+  </div>
+</section>
+
+<!-- 2. FRASE: las palabras se encienden con el scroll -->
+<section class="statement" aria-label="Cómo se siente">
+  <p class="reveal">No hay motor ni ventanilla. Escuchas el quemador, después nada, y el desierto se aleja bajo tus pies <em>a paso de caminata.</em></p>
+  <dl class="stats">
+    <div><dt>metros sobre el fondo del valle</dt><dd><span data-count="1200">1.200</span></dd></div>
+    <div><dt>minutos en el aire</dt><dd><span data-count="75">75</span></dd></div>
+    <div><dt>mañanas al año en que se puede volar</dt><dd><span data-count="310">310</span></dd></div>
+  </dl>
+</section>
+
+<!-- cinta que reacciona a la velocidad del scroll -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>arriba antes que el sol</span><i></i><span>sin motor</span><i></i><span>sin apuro</span><i></i><span>arriba antes que el sol</span><i></i><span>sin motor</span><i></i><span>sin apuro</span><i></i>
+  </div>
+</div>
+
+<!-- 3. LA MAÑANA: línea de tiempo horizontal movida por el scroll vertical -->
+<section class="morning" id="morning" aria-label="La mañana, hora por hora">
+  <div class="morning-stage">
+    <div class="morning-track">
+      <header class="panel panel-intro">
+        <p class="eyebrow">La mañana</p>
+        <h2>Cuatro horas, <em>del frío al café.</em></h2>
+        <p>Te pasamos a buscar de noche y estás de vuelta en el pueblo antes de que apriete el calor. Sigue bajando: la mañana avanza hacia el lado.</p>
+      </header>
+
+      <article class="panel">
+        <span class="time">05:20</span>
+        <figure><img src="assets/scene-4.webp" alt="Globos inflándose en la planicie del desierto antes del amanecer" width="896" height="1120" loading="lazy"></figure>
+        <div class="panel-text"><h3>El inflado</h3><p>Con un chocolate caliente en la mano, miras cómo el equipo llena el globo. Toma veinte minutos y suena más fuerte de lo que imaginas.</p></div>
+      </article>
+
+      <article class="panel">
+        <span class="time">06:10</span>
+        <figure><img src="assets/scene-1.webp" alt="Vista desde la canasta sobre la cordillera de la Sal y los volcanes" width="896" height="1120" loading="lazy"></figure>
+        <div class="panel-text"><h3>El despegue</h3><p>Sin sacudida y sin carrera. El suelo te suelta y el Valle de la Luna se abre debajo.</p></div>
+      </article>
+
+      <article class="panel">
+        <span class="time">06:50</span>
+        <figure><img src="assets/scene-2.webp" alt="El interior del globo a rayas visto desde abajo con el quemador encendido" width="896" height="1120" loading="lazy"></figure>
+        <div class="panel-text"><h3>El ascenso</h3><p>El piloto sube con el quemador hasta los 1.200 metros y deja que el viento elija la ruta. Nadie sabe bien dónde van a aterrizar.</p></div>
+      </article>
+
+      <article class="panel">
+        <span class="time">07:40</span>
+        <figure><img src="assets/scene-3.webp" alt="Mesa de desayuno en el desierto junto al globo desinflado" width="896" height="1120" loading="lazy"></figure>
+        <div class="panel-text"><h3>Desayuno donde aterrices</h3><p>La camioneta de apoyo ya está ahí con la mesa puesta, pan fresco y café. A las 09:15 estás de vuelta en San Pedro.</p></div>
+      </article>
+    </div>
+    <div class="morning-bar"><i></i></div>
+  </div>
+</section>
+
+<!-- 4. LA LUZ: la persona entre letras en movimiento, inclinación 3D real, selector de luz -->
+<section class="light" id="light" aria-label="Elige tu luz">
+  <header class="section-head">
+    <p class="eyebrow">La luz</p>
+    <h2>Elige el cielo <em>en el que vuelas.</em></h2>
+    <p>Mueve el cursor sobre la escena y después cambia la hora.</p>
+  </header>
+
+  <div class="scene" data-light="first">
+    <div class="scene-inner">
+      <div class="s-sky s-first"></div>
+      <div class="s-sky s-gold"></div>
+      <div class="s-sky s-clear"></div>
+      <div class="s-sun"></div>
+      <div class="s-line s-back" aria-hidden="true"><span>sobre el desierto · sobre el desierto · sobre el desierto · sobre el desierto · </span></div>
+      <img class="s-balloon" src="assets/balloon.webp" alt="" width="700" height="1033" loading="lazy">
+      <img class="s-person" src="assets/person.webp" alt="Pasajera bajo la luz cambiante de la mañana" width="843" height="1062" loading="lazy">
+      <div class="s-line s-front" aria-hidden="true"><span>primera luz · hora dorada · mañana despejada · primera luz · hora dorada · mañana despejada · </span></div>
+      <div class="s-clouds"></div>
+    </div>
+  </div>
+
+  <div class="light-picker" role="group" aria-label="Hora del vuelo">
+    <button type="button" data-set="first" aria-pressed="true"><b>06:10</b> Primera luz</button>
+    <button type="button" data-set="gold" aria-pressed="false"><b>06:45</b> Hora dorada</button>
+    <button type="button" data-set="clear" aria-pressed="false"><b>07:30</b> Mañana despejada</button>
+  </div>
+  <p class="light-note" id="lightNote">Volcanes rosados y sombras largas y azules. Es el horario más frío y el que piden los fotógrafos.</p>
+</section>
+
+<!-- 5. VUELOS: tarjetas que se inclinan -->
+<section class="flights" id="flights" aria-label="Vuelos y precios">
+  <header class="section-head">
+    <p class="eyebrow">Vuelos</p>
+    <h2>Tres maneras <em>de subir.</em></h2>
+  </header>
+  <div class="cards">
+    <article class="card">
+      <div class="card-in">
+        <span class="tag">El más reservado</span>
+        <h3>Canasta compartida</h3>
+        <p class="price"><b>US$290</b> por persona</p>
+        <ul><li>Hasta 8 pasajeros</li><li>75 minutos en el aire</li><li>Traslado desde tu hotel y desayuno</li></ul>
+        <a class="btn btn-ghost" href="#book">Elegir</a>
+      </div>
+    </article>
+    <article class="card card-accent">
+      <div class="card-in">
+        <span class="tag">Solo para dos</span>
+        <h3>Canasta privada</h3>
+        <p class="price"><b>US$890</b> por pareja</p>
+        <ul><li>Piloto y canasta solo para ustedes</li><li>90 minutos en el aire</li><li>Espumante al aterrizar</li></ul>
+        <a class="btn" href="#book">Elegir</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-in">
+        <span class="tag">Seis mañanas al mes</span>
+        <h3>Vuelo de luna</h3>
+        <p class="price"><b>US$420</b> por persona</p>
+        <ul><li>Despegue con luna llena</li><li>Sol y luna en el mismo cielo</li><li>Hasta 6 pasajeros</li></ul>
+        <a class="btn btn-ghost" href="#book">Elegir</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- 6. RESERVA -->
+<section class="book" id="book" aria-label="Reserva">
+  <img class="b-balloon b1" src="assets/balloon.webp" alt="" width="700" height="1033" loading="lazy">
+  <img class="b-balloon b2" src="assets/balloon.webp" alt="" width="700" height="1033" loading="lazy">
+  <img class="b-balloon b3" src="assets/balloon.webp" alt="" width="700" height="1033" loading="lazy">
+  <div class="book-copy">
+    <h2>Arriba antes <em>que el sol.</em></h2>
+    <p>Cuéntanos tus fechas y te guardamos un lugar en la canasta por 48 horas.</p>
+    <a class="btn btn-big magnetic" href="#top"><span>Guardar mi lugar</span></a>
+  </div>
+  <footer class="foot">
+    <span>nimbo° · Caracoles 195, San Pedro de Atacama</span>
+    <span>Sitio conceptual. Nimbo es una empresa ficticia y sus precios son ejemplos.</span>
+  </footer>
+</section>
+
+</main>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
