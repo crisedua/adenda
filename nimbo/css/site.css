@@ -102,7 +102,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 }
 .alt-read b { font-family: var(--display); font-size: 1rem; font-weight: 700; }
 .alt-read small { font-size: 0.6rem; letter-spacing: 0.12em; color: var(--soft); }
-@media (max-width: 720px) { .alt-rule { display: none; } .alt { top: auto; bottom: 14px; transform: none; } }
+@media (max-width: 720px) { .alt-rule { display: none; } .alt { top: auto; bottom: 78px; transform: none; } }
 
 /* ---------- hero ---------- */
 .hero { height: 190vh; height: 190svh; position: relative; }
@@ -323,3 +323,11 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 .back-home { display: inline-flex; align-items: center; gap: 6px; padding: 8px 13px; border-radius: 999px; background: #161a2b; color: #fff; font: 600 13px/1 system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: 0; text-transform: none; text-decoration: none; white-space: nowrap; transition: transform 0.2s ease; }
 .back-home:hover { transform: translateX(-2px); }
 @media (max-width: 560px) { .back-home span { display: none; } .back-home { padding: 8px 11px; } .nav-left { gap: 8px; } }
+
+/* floating WhatsApp contact */
+.wa-float { position: fixed; right: 18px; bottom: 18px; z-index: 70; display: inline-flex; align-items: center; gap: 10px; padding: 13px 20px 13px 15px; border-radius: 999px; background: #25d366; color: #fff; font: 700 15px/1 system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: 0; text-decoration: none; white-space: nowrap; box-shadow: 0 16px 34px -12px rgba(18, 140, 70, 0.75); transition: transform 0.25s ease, box-shadow 0.25s ease; }
+.wa-float::before { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.55); animation: wa-pulse 2.4s ease-out infinite; pointer-events: none; }
+.wa-float:hover { transform: translateY(-3px) scale(1.04); }
+.wa-float svg { flex: none; }
+@keyframes wa-pulse { 70%, 100% { box-shadow: 0 0 0 18px rgba(37, 211, 102, 0); } }
+@media (max-width: 560px) { .wa-float { right: 14px; bottom: 14px; padding: 14px; } .wa-float span { display: none; } }
