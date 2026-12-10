@@ -145,6 +145,9 @@ em { font-style: normal; color: var(--tomato); }
   .scroll-cue { display: none; }
 }
 
-/* link back to the gallery of examples */
-.back-home { position: fixed; left: 16px; bottom: 16px; z-index: 60; display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: rgba(255, 255, 255, 0.9); color: #161a2b; font: 600 14px/1 system-ui, -apple-system, "Segoe UI", sans-serif; text-decoration: none; box-shadow: 0 10px 26px -12px rgba(22, 26, 43, 0.5), 0 0 0 1px rgba(22, 26, 43, 0.1); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); transition: transform 0.2s ease, background 0.2s ease; }
-.back-home:hover { transform: translateY(-2px); background: #fff; }
+/* link back to the gallery of examples, first item in the top bar */
+.nav-left { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.back-home { display: inline-flex; align-items: center; gap: 6px; padding: 8px 13px; border-radius: 999px; background: #161a2b; color: #fff; font: 600 13px/1 system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: 0; text-transform: none; text-decoration: none; white-space: nowrap; transition: transform 0.2s ease; }
+.back-home:hover { transform: translateX(-2px); }
+@media (max-width: 560px) { .back-home span { display: none; } .back-home { padding: 8px 11px; } .nav-left { gap: 8px; } }
+@media (max-width: 560px) { .nav .brand { font-size: 1.05rem; white-space: nowrap; } .nav .btn-small { white-space: nowrap; padding-inline: 0.9em; font-size: 0.82rem; } }
