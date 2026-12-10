@@ -42,7 +42,7 @@ em { font-style: normal; color: var(--pop); }
 .nav-links { display: flex; gap: clamp(10px, 2vw, 28px); }
 .nav-links a { text-decoration: none; font-weight: 500; font-size: 0.95rem; }
 .nav-links a:hover { color: var(--pop); }
-@media (max-width: 760px) { .nav-links { display: none; } .brand { font-size: 0.88rem; } .nav { padding-left: 14px; } }
+@media (max-width: 760px) { .nav-links { display: none; } .brand { font-size: 0.78rem; gap: 7px; } .nav { padding-left: 12px; } .nav .btn-small { padding: 0.55em 0.9em; font-size: 0.8rem; } }
 
 /* hero */
 .hero { height: 210vh; position: relative; }
