@@ -17,6 +17,9 @@
   });
 
   /* booking: day and hour chips update the button. Nothing is sent anywhere. */
+  var en = document.documentElement.lang === 'en';
+  var days = { lunes: 'Monday', martes: 'Tuesday', 'miércoles': 'Wednesday', jueves: 'Thursday', viernes: 'Friday' };
+  var dayName = function () { return en ? days[pick.day] : pick.day; };
   var pick = { day: 'lunes', hour: '10:30' };
   var btn = $('#bookBtn'), note = $('#bookNote');
   $$('.chips').forEach(function (group) {
@@ -24,13 +27,15 @@
       b.addEventListener('click', function () {
         $$('button', group).forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
         pick[group.dataset.pick] = b.dataset.v;
-        btn.textContent = 'Reservar ' + pick.day + ', ' + pick.hour;
-        note.textContent = 'Av. Providencia 1650, piso 4 · +56 2 5555 0136';
+        btn.textContent = (en ? 'Book ' : 'Reservar ') + dayName() + ', ' + pick.hour;
+        note.textContent = 'Av. Providencia 1650, ' + (en ? '4th floor' : 'piso 4') + ' · +56 2 5555 0136';
       });
     });
   });
   btn.addEventListener('click', function () {
-    note.textContent = 'Elegiste el ' + pick.day + ' a las ' + pick.hour + '. Esto es una demostración: en el sitio real, aquí se confirma la reserva.';
+    note.textContent = en
+      ? 'You picked ' + dayName() + ' at ' + pick.hour + '. This is a demo: on the real site, the booking is confirmed here.'
+      : 'Elegiste el ' + pick.day + ' a las ' + pick.hour + '. Esto es una demostración: en el sitio real, aquí se confirma la reserva.';
   });
 
   if (!Kit.on) return;

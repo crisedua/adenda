@@ -39,11 +39,12 @@
   });
 
   /* ---------- light picker (works with or without motion) ---------- */
+  var en = document.documentElement.lang === 'en';
   var scene = $('.scene');
   var notes = {
-    first: 'Volcanes rosados y sombras largas y azules. Es el horario más frío y el que piden los fotógrafos.',
-    gold: 'El sol asoma sobre el Licancabur y todo el valle se pone color miel. Es la hora que más nos piden.',
-    clear: 'Manos tibias, horizonte nítido y el salar a la vista, a sesenta kilómetros.'
+    first: en ? "Pink volcanoes and long blue shadows. It's the coldest slot and the one photographers ask for." : 'Volcanes rosados y sombras largas y azules. Es el horario más frío y el que piden los fotógrafos.',
+    gold: en ? "The sun comes up over Licancabur and the whole valley turns honey-colored. It's the slot people ask for most." : 'El sol asoma sobre el Licancabur y todo el valle se pone color miel. Es la hora que más nos piden.',
+    clear: en ? 'Warm hands, a sharp horizon and the salt flat in view, sixty kilometers away.' : 'Manos tibias, horizonte nítido y el salar a la vista, a sesenta kilómetros.'
   };
   $$('.light-picker button').forEach(function (btn) {
     btn.addEventListener('click', function () {
@@ -127,7 +128,7 @@
       v: end, duration: 1.8, ease: 'power2.out',
       scrollTrigger: { trigger: el, start: 'top 88%', once: true },
       onStart: function () { el.textContent = '0'; },
-      onUpdate: function () { el.textContent = Math.round(o.v).toLocaleString('de-DE'); }
+      onUpdate: function () { el.textContent = Math.round(o.v).toLocaleString(document.documentElement.lang === 'en' ? 'en-US' : 'de-DE'); }
     });
   });
   gsap.from('.stats > div', { y: 40, opacity: 0, duration: 0.9, ease: 'power3.out', stagger: 0.12, scrollTrigger: { trigger: '.stats', start: 'top 88%' } });

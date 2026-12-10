@@ -71,7 +71,7 @@
     gsap.to(o, {
       v: end, duration: 1.8, ease: 'power2.out', scrollTrigger: { trigger: el, start: 'top 90%', once: true },
       onStart: function () { el.textContent = '0'; },
-      onUpdate: function () { el.textContent = Math.round(o.v).toLocaleString('de-DE'); }
+      onUpdate: function () { el.textContent = Math.round(o.v).toLocaleString(document.documentElement.lang === 'en' ? 'en-US' : 'de-DE'); }
     });
   });
 
