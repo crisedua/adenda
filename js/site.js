@@ -29,9 +29,9 @@
   /* ---------- light picker (works with or without motion) ---------- */
   var scene = $('.scene');
   var notes = {
-    first: 'Pink volcanoes, long blue shadows. The coldest slot and the one photographers ask for.',
-    gold: 'The sun clears Licancabur and the whole valley turns the colour of honey. Our most requested hour.',
-    clear: 'Warm hands, sharp horizon, and you can see the salt flat sixty kilometres away.'
+    first: 'Volcanes rosados y sombras largas y azules. Es el horario más frío y el que piden los fotógrafos.',
+    gold: 'El sol asoma sobre el Licancabur y todo el valle se pone color miel. Es la hora que más nos piden.',
+    clear: 'Manos tibias, horizonte nítido y el salar a la vista, a sesenta kilómetros.'
   };
   $$('.light-picker button').forEach(function (btn) {
     btn.addEventListener('click', function () {
@@ -115,7 +115,7 @@
       v: end, duration: 1.8, ease: 'power2.out',
       scrollTrigger: { trigger: el, start: 'top 88%', once: true },
       onStart: function () { el.textContent = '0'; },
-      onUpdate: function () { el.textContent = Math.round(o.v).toLocaleString('en-US'); }
+      onUpdate: function () { el.textContent = Math.round(o.v).toLocaleString('de-DE'); }
     });
   });
   gsap.from('.stats > div', { y: 40, opacity: 0, duration: 0.9, ease: 'power3.out', stagger: 0.12, scrollTrigger: { trigger: '.stats', start: 'top 88%' } });

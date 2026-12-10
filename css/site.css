@@ -122,7 +122,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 }
 .l-word span { display: inline-block; }
 .l-far img { position: absolute; left: 61%; top: 13%; width: clamp(40px, 5vw, 84px); opacity: 0.85; filter: saturate(0.8) blur(0.4px); }
-.l-mid img { position: absolute; left: 7%; top: 20%; width: clamp(96px, 15vw, 250px); filter: drop-shadow(0 30px 30px rgba(20, 35, 90, 0.18)); animation: bob 7s ease-in-out infinite; }
+.l-mid img { position: absolute; left: 6%; top: 12%; width: clamp(96px, 12vw, 200px); filter: drop-shadow(0 30px 30px rgba(20, 35, 90, 0.18)); animation: bob 7s ease-in-out infinite; }
 .l-person img {
   position: absolute; right: 5vw; bottom: -4%; height: 84%; width: auto; max-width: none;
   filter: drop-shadow(-18px 20px 40px rgba(20, 35, 90, 0.22));
@@ -140,6 +140,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
   position: absolute; left: var(--gutter); bottom: clamp(28px, 7vh, 80px); z-index: 3;
   max-width: min(600px, 52vw); display: grid; gap: 18px;
 }
+.hero-copy h1 { font-size: clamp(2.3rem, 5vw, 4.6rem); }
 .hero-copy .lede { max-width: 44ch; font-size: 1.1rem; }
 .hero-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; margin-top: 6px; }
 
@@ -285,7 +286,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 .card-in > * { transform: translateZ(28px); }
 .card-in h3 { transform: translateZ(54px); font-size: 2rem; }
 .card-in .price { transform: translateZ(70px); color: var(--soft); }
-.price b { font-family: var(--display); font-weight: 800; font-stretch: 78%; font-size: 3.4rem; line-height: 1; color: var(--blue); margin-right: 6px; font-variant-numeric: tabular-nums; }
+.price b { font-family: var(--display); font-weight: 800; font-stretch: 78%; font-size: 3rem; line-height: 1; color: var(--blue); margin-right: 6px; font-variant-numeric: tabular-nums; }
 .tag { justify-self: start; padding: 5px 11px; border-radius: 999px; font-size: 0.78rem; font-weight: 600; background: var(--peach); }
 .card ul { display: grid; gap: 8px; padding: 14px 0; border-top: 1px solid rgba(20, 35, 90, 0.14); }
 .card li { padding-left: 20px; position: relative; }
@@ -308,7 +309,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 .magnetic { will-change: transform; }
 .magnetic span { display: inline-block; pointer-events: none; }
 .foot { position: relative; z-index: 2; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding: 22px var(--gutter) 26px; font-size: 0.85rem; color: var(--soft); }
-@media (max-width: 700px) { .b1 { top: 6%; right: 4%; } .b2 { top: 30%; right: 52%; } }
+@media (max-width: 700px) { .b1 { top: 6%; right: 4%; } .b2 { top: 5%; right: 62%; } }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition-duration: 0.01ms !important; }
