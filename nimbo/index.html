@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Figtree:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=3">
+<link rel="stylesheet" href="css/site.css?v=4">
 </head>
 <body>
 
@@ -80,41 +80,40 @@
   </div>
 </div>
 
-<!-- 3. LA MAÑANA: línea de tiempo horizontal movida por el scroll vertical -->
+<!-- 3. LA MAÑANA: eliges la hora y aparece ese momento -->
 <section class="morning" id="morning" aria-label="La mañana, hora por hora">
-  <div class="morning-stage">
-    <div class="morning-track">
-      <header class="panel panel-intro">
-        <p class="eyebrow">La mañana</p>
-        <h2>Cuatro horas, <em>del frío al café.</em></h2>
-        <p>Te pasamos a buscar de noche y estás de vuelta en el pueblo antes de que apriete el calor. Sigue bajando: la mañana avanza hacia el lado.</p>
-      </header>
-
-      <article class="panel">
-        <span class="time">05:20</span>
-        <figure><img src="assets/scene-4.webp" alt="Globos inflándose en la planicie del desierto antes del amanecer" width="896" height="1120" loading="lazy"></figure>
-        <div class="panel-text"><h3>El inflado</h3><p>Con un chocolate caliente en la mano, miras cómo el equipo llena el globo. Toma veinte minutos y suena más fuerte de lo que imaginas.</p></div>
-      </article>
-
-      <article class="panel">
-        <span class="time">06:10</span>
-        <figure><img src="assets/scene-1.webp" alt="Vista desde la canasta sobre la cordillera de la Sal y los volcanes" width="896" height="1120" loading="lazy"></figure>
-        <div class="panel-text"><h3>El despegue</h3><p>Sin sacudida y sin carrera. El suelo te suelta y el Valle de la Luna se abre debajo.</p></div>
-      </article>
-
-      <article class="panel">
-        <span class="time">06:50</span>
-        <figure><img src="assets/scene-2.webp" alt="El interior del globo a rayas visto desde abajo con el quemador encendido" width="896" height="1120" loading="lazy"></figure>
-        <div class="panel-text"><h3>El ascenso</h3><p>El piloto sube con el quemador hasta los 1.200 metros y deja que el viento elija la ruta. Nadie sabe bien dónde van a aterrizar.</p></div>
-      </article>
-
-      <article class="panel">
-        <span class="time">07:40</span>
-        <figure><img src="assets/scene-3.webp" alt="Mesa de desayuno en el desierto junto al globo desinflado" width="896" height="1120" loading="lazy"></figure>
-        <div class="panel-text"><h3>Desayuno donde aterrices</h3><p>La camioneta de apoyo ya está ahí con la mesa puesta, pan fresco y café. A las 09:15 estás de vuelta en San Pedro.</p></div>
-      </article>
+  <div class="morning-side">
+    <p class="eyebrow">La mañana</p>
+    <h2>Cuatro horas, <em>del frío al café.</em></h2>
+    <p class="morning-lede">Te pasamos a buscar de noche y estás de vuelta en el pueblo antes de que apriete el calor. Elige una hora.</p>
+    <div class="hours" role="group" aria-label="Elegir hora de la mañana">
+      <button type="button" class="hour is-on" data-hour="0" aria-pressed="true"><b>05:20</b><span>El inflado</span></button>
+      <button type="button" class="hour" data-hour="1" aria-pressed="false"><b>06:10</b><span>El despegue</span></button>
+      <button type="button" class="hour" data-hour="2" aria-pressed="false"><b>06:50</b><span>El ascenso</span></button>
+      <button type="button" class="hour" data-hour="3" aria-pressed="false"><b>07:40</b><span>Desayuno donde aterrices</span></button>
     </div>
-    <div class="morning-bar"><i></i></div>
+  </div>
+  <div class="moments" aria-live="polite">
+      <article class="moment is-on" data-hour="0">
+        <span class="time" aria-hidden="true">05:20</span>
+        <figure><img src="assets/scene-4.webp" alt="Globos inflándose en la planicie del desierto antes del amanecer" width="896" height="1120"></figure>
+        <div class="moment-text"><h3>El inflado</h3><p>Con un chocolate caliente en la mano, miras cómo el equipo llena el globo. Toma veinte minutos y suena más fuerte de lo que imaginas.</p></div>
+      </article>
+      <article class="moment" data-hour="1">
+        <span class="time" aria-hidden="true">06:10</span>
+        <figure><img src="assets/scene-1.webp" alt="Vista desde la canasta sobre la cordillera de la Sal y los volcanes" width="896" height="1120"></figure>
+        <div class="moment-text"><h3>El despegue</h3><p>Sin sacudida y sin carrera. El suelo te suelta y el Valle de la Luna se abre debajo.</p></div>
+      </article>
+      <article class="moment" data-hour="2">
+        <span class="time" aria-hidden="true">06:50</span>
+        <figure><img src="assets/scene-2.webp" alt="El interior del globo a rayas visto desde abajo con el quemador encendido" width="896" height="1120"></figure>
+        <div class="moment-text"><h3>El ascenso</h3><p>El piloto sube con el quemador hasta los 1.200 metros y deja que el viento elija la ruta. Nadie sabe bien dónde van a aterrizar.</p></div>
+      </article>
+      <article class="moment" data-hour="3">
+        <span class="time" aria-hidden="true">07:40</span>
+        <figure><img src="assets/scene-3.webp" alt="Mesa de desayuno en el desierto junto al globo desinflado" width="896" height="1120"></figure>
+        <div class="moment-text"><h3>Desayuno donde aterrices</h3><p>La camioneta de apoyo ya está ahí con la mesa puesta, pan fresco y café. A las 09:15 estás de vuelta en San Pedro.</p></div>
+      </article>
   </div>
 </section>
 

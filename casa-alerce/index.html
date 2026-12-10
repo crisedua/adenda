@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Albert+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=3">
+<link rel="stylesheet" href="css/site.css?v=4">
 </head>
 <body>
 
@@ -74,47 +74,44 @@
   </div>
 </div>
 
-<!-- 3. RECORRIDO: pieza por pieza, con el plano que se ilumina -->
-<section class="tour" id="recorrido" data-hscroll aria-label="Recorrido pieza por pieza">
-  <div class="tour-stage">
-    <div class="h-track">
-      <header class="panel panel-intro">
-        <p class="eyebrow">Recorrido</p>
-        <h2>Pieza <em>por pieza.</em></h2>
-        <p>Sigue bajando y la casa pasa hacia el lado. El plano de la esquina te dice dónde estás parado.</p>
-      </header>
-
-      <article class="panel" data-room="living">
-        <figure><img src="assets/living.webp" alt="Living con estufa a leña y ventanales al lago" width="1168" height="880" loading="lazy"></figure>
-        <div class="panel-text"><span class="m2">48 m²</span><h3>Living</h3><p>Cielo a 4,2 metros, estufa a leña y ventanal de muro a muro. El sofá mira al Osorno.</p></div>
+<!-- 3. RECORRIDO: el plano manda, tocas una pieza y aparece su foto -->
+<section class="tour" id="recorrido" aria-label="Recorrido pieza por pieza">
+  <header class="section-head" data-rise>
+    <p class="eyebrow">Recorrido</p>
+    <h2>Pieza <em>por pieza.</em></h2>
+    <p>Toca una pieza del plano y aparece su foto.</p>
+  </header>
+  <div class="tour-grid">
+    <div class="plan" data-rise>
+      <svg viewBox="0 0 240 150" aria-hidden="true">
+        <g class="room is-here" data-plan="living"><rect x="6" y="6" width="96" height="86" rx="3"/><text x="54" y="52">Living</text><circle cx="54" cy="66" r="3.2"/></g>
+        <g class="room" data-plan="cocina"><rect x="106" y="6" width="52" height="86" rx="3"/><text x="132" y="52">Cocina</text><circle cx="132" cy="66" r="3.2"/></g>
+        <g class="room" data-plan="dormitorio"><rect x="162" y="6" width="72" height="52" rx="3"/><text x="198" y="30">Dorm.</text><circle cx="198" cy="42" r="3.2"/></g>
+        <rect class="room-off" x="162" y="62" width="34" height="30" rx="3"/>
+        <rect class="room-off" x="200" y="62" width="34" height="30" rx="3"/>
+        <g class="room" data-plan="terraza"><rect x="6" y="96" width="228" height="48" rx="3"/><text x="120" y="118">Terraza</text><circle cx="120" cy="131" r="3.2"/></g>
+      </svg>
+      <div class="room-chips" role="group" aria-label="Elegir pieza"><button type="button" class="room-chip is-on" data-go="living" aria-pressed="true">Living</button><button type="button" class="room-chip" data-go="cocina" aria-pressed="false">Cocina</button><button type="button" class="room-chip" data-go="dormitorio" aria-pressed="false">Dormitorio</button><button type="button" class="room-chip" data-go="terraza" aria-pressed="false">Terraza</button></div>
+      <p class="plan-foot"><span>Planta única · 186 m²</span><small>N ↑ · escala 1:200</small></p>
+    </div>
+    <div class="viewer" aria-live="polite">
+      <article class="view is-on" data-room="living">
+        <figure><img src="assets/living.webp" alt="Living con estufa a leña y ventanales al lago" width="1168" height="880"><span class="m2">48 m²</span></figure>
+        <div class="view-text"><h3>Living</h3><p>Cielo a 4,2 metros, estufa a leña y ventanal de muro a muro. El sofá mira al Osorno.</p></div>
       </article>
-      <article class="panel" data-room="cocina">
-        <figure><img src="assets/cocina.webp" alt="Cocina abierta con isla de piedra blanca" width="1168" height="880" loading="lazy"></figure>
-        <div class="panel-text"><span class="m2">22 m²</span><h3>Cocina</h3><p>Isla de cuarzo para tres, cocina a gas de seis platos y despensa con salida al huerto.</p></div>
+      <article class="view" data-room="cocina">
+        <figure><img src="assets/cocina.webp" alt="Cocina abierta con isla de piedra blanca" width="1168" height="880"><span class="m2">22 m²</span></figure>
+        <div class="view-text"><h3>Cocina</h3><p>Isla de cuarzo para tres, cocina a gas de seis platos y despensa con salida al huerto.</p></div>
       </article>
-      <article class="panel" data-room="dormitorio">
-        <figure><img src="assets/dormitorio.webp" alt="Dormitorio principal con vista al lago y al volcán" width="1168" height="880" loading="lazy"></figure>
-        <div class="panel-text"><span class="m2">26 m²</span><h3>Dormitorio principal</h3><p>En suite, con walk-in closet y una ventana a la altura de la cama para ver amanecer sin levantarse.</p></div>
+      <article class="view" data-room="dormitorio">
+        <figure><img src="assets/dormitorio.webp" alt="Dormitorio principal con vista al lago y al volcán" width="1168" height="880"><span class="m2">26 m²</span></figure>
+        <div class="view-text"><h3>Dormitorio principal</h3><p>En suite, con walk-in closet y una ventana a la altura de la cama para ver amanecer sin levantarse.</p></div>
       </article>
-      <article class="panel" data-room="terraza">
-        <figure><img src="assets/terraza.webp" alt="Terraza de madera con tinaja caliente frente al lago" width="1168" height="880" loading="lazy"></figure>
-        <div class="panel-text"><span class="m2">42 m²</span><h3>Terraza</h3><p>Deck de pino impregnado con tinaja caliente a leña. Capacidad comprobada: seis adultos y una tabla de quesos.</p></div>
+      <article class="view" data-room="terraza">
+        <figure><img src="assets/terraza.webp" alt="Terraza de madera con tinaja caliente frente al lago" width="1168" height="880"><span class="m2">42 m²</span></figure>
+        <div class="view-text"><h3>Terraza</h3><p>Deck de pino impregnado con tinaja caliente a leña. Capacidad comprobada: seis adultos y una tabla de quesos.</p></div>
       </article>
     </div>
-
-    <aside class="plan" aria-label="Plano de la casa">
-      <svg viewBox="0 0 240 150" role="img" aria-label="Plano de planta">
-        <rect class="room" data-plan="terraza" x="6" y="96" width="228" height="48" rx="3"/>
-        <rect class="room" data-plan="living" x="6" y="6" width="96" height="86" rx="3"/>
-        <rect class="room" data-plan="cocina" x="106" y="6" width="52" height="86" rx="3"/>
-        <rect class="room" data-plan="dormitorio" x="162" y="6" width="72" height="52" rx="3"/>
-        <rect class="room room-off" x="162" y="62" width="34" height="30" rx="3"/>
-        <rect class="room room-off" x="200" y="62" width="34" height="30" rx="3"/>
-        <text x="54" y="52">Living</text><text x="132" y="52">Cocina</text><text x="198" y="35">Dorm.</text><text x="120" y="124">Terraza</text>
-      </svg>
-      <p><span id="planName">Living</span><small>N ↑ · escala 1:200</small></p>
-    </aside>
-    <div class="h-bar"><i></i></div>
   </div>
 </section>
 

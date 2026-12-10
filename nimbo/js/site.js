@@ -1,5 +1,17 @@
 (function () {
   'use strict';
+  /* the morning: works with or without motion */
+  (function () {
+    var q = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
+    var hours = q('.hour'), moments = q('.moment');
+    hours.forEach(function (h) {
+      h.addEventListener('click', function () {
+        hours.forEach(function (o) { var on = o === h; o.classList.toggle('is-on', on); o.setAttribute('aria-pressed', on); });
+        moments.forEach(function (m) { m.classList.toggle('is-on', m.dataset.hour === h.dataset.hour); });
+      });
+    });
+  })();
+
   if (!window.gsap || !window.ScrollTrigger) return; // page stays fully readable without motion
 
   gsap.registerPlugin(ScrollTrigger);
@@ -132,20 +144,9 @@
     }
   });
 
-  /* ---------- the morning: vertical scroll moves the track sideways ---------- */
-  var mTrack = $('.morning-track');
-  var dist = function () { return Math.max(0, mTrack.scrollWidth - window.innerWidth); };
-  var slide = gsap.to(mTrack, {
-    x: function () { return -dist(); }, ease: 'none',
-    scrollTrigger: { trigger: '.morning', start: 'top top', end: 'bottom bottom', scrub: 0.5, invalidateOnRefresh: true }
-  });
-  gsap.to('.morning-bar i', { scaleX: 1, ease: 'none', scrollTrigger: { trigger: '.morning', start: 'top top', end: 'bottom bottom', scrub: 0.3 } });
-  $$('.morning .panel:not(.panel-intro)').forEach(function (p) {
-    var st = { containerAnimation: slide, trigger: p, start: 'left right', end: 'right left', scrub: true };
-    gsap.fromTo($('img', p), { xPercent: 0 }, { xPercent: -19, ease: 'none', scrollTrigger: st });
-    gsap.fromTo($('.time', p), { x: 90 }, { x: -90, ease: 'none', scrollTrigger: st });
-    gsap.from($('.panel-text', p), { y: 40, opacity: 0, duration: 0.7, ease: 'power3.out', scrollTrigger: { containerAnimation: slide, trigger: p, start: 'left 78%' } });
-  });
+  /* ---------- the morning: pick an hour, that moment comes forward ---------- */
+  gsap.from('.morning-side > *', { y: 40, opacity: 0, duration: 0.8, ease: 'power3.out', stagger: 0.08, scrollTrigger: { trigger: '.morning', start: 'top 72%' } });
+  gsap.from('.moments', { y: 80, opacity: 0, duration: 1, ease: 'power3.out', scrollTrigger: { trigger: '.morning', start: 'top 72%' } });
 
   /* ---------- the light: type passes behind and in front of her ---------- */
   var lightST = { trigger: '.scene', start: 'top bottom', end: 'bottom top', scrub: 0.6 };

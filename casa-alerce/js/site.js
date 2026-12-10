@@ -8,6 +8,16 @@
   var compare = $('.compare'), range = $('#compareRange');
   range.addEventListener('input', function () { compare.style.setProperty('--pos', range.value + '%'); });
 
+  /* tour: the plan is the control. Click a room (or its chip) and its photo comes forward */
+  var planRooms = $$('.plan .room'), chips = $$('.room-chip'), views = $$('.view');
+  function show(id) {
+    planRooms.forEach(function (r) { r.classList.toggle('is-here', r.dataset.plan === id); });
+    chips.forEach(function (c) { var on = c.dataset.go === id; c.classList.toggle('is-on', on); c.setAttribute('aria-pressed', on); });
+    views.forEach(function (v) { v.classList.toggle('is-on', v.dataset.room === id); });
+  }
+  planRooms.forEach(function (r) { r.addEventListener('click', function () { show(r.dataset.plan); }); });
+  chips.forEach(function (c) { c.addEventListener('click', function () { show(c.dataset.go); }); });
+
   if (!Kit.on) return;
 
   /* hero: load sequence */
@@ -27,22 +37,6 @@
     .to(root, { '--ft': '0vh', '--fr': '0vw', '--fb': '0vh', '--fl': '0vw', '--frad': '0px', duration: 0.55, ease: 'power1.inOut' }, 0.05)
     .fromTo('.frame > img', { scale: 1.12 }, { scale: 1, duration: 0.6 }, 0)
     .to('.spots li', { autoAlpha: 1, y: 0, startAt: { y: 20 }, duration: 0.08, stagger: 0.08 }, 0.62);
-
-  /* tour: photos drift inside their frames, the plan lights up the room you are in */
-  var slide = Kit.hscroll.recorrido;
-  var rooms = $$('.plan .room[data-plan]'), planName = $('#planName');
-  var names = { living: 'Living', cocina: 'Cocina', dormitorio: 'Dormitorio', terraza: 'Terraza' };
-  function here(id) {
-    rooms.forEach(function (r) { r.classList.toggle('is-here', r.dataset.plan === id); });
-    planName.textContent = names[id];
-  }
-  here('living');
-  $$('.tour .panel[data-room]').forEach(function (p) {
-    gsap.fromTo($('img', p), { xPercent: 0 }, { xPercent: -18, ease: 'none', scrollTrigger: { containerAnimation: slide, trigger: p, start: 'left right', end: 'right left', scrub: true } });
-    gsap.from($('.panel-text', p), { y: 36, opacity: 0, duration: 0.7, ease: 'power3.out', scrollTrigger: { containerAnimation: slide, trigger: p, start: 'left 78%' } });
-    ScrollTrigger.create({ containerAnimation: slide, trigger: p, start: 'left 55%', end: 'right 55%', onToggle: function (self) { if (self.isActive) here(p.dataset.room); } });
-  });
-  gsap.from('.plan', { y: 60, opacity: 0, duration: 0.8, ease: 'power3.out', scrollTrigger: { trigger: '.tour', start: 'top 30%' } });
 
   /* comparison: sweeps once as it arrives, so people see it moves */
   var sweep = { v: 50 };

@@ -44,7 +44,7 @@ em { font-style: normal; color: var(--tomato); }
 @media (max-width: 640px) { .nav-links { display: none; } }
 
 /* hero */
-.hero { height: 300vh; position: relative; }
+.hero { height: 230vh; position: relative; }
 .hero-stage { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; background: radial-gradient(circle at 72% 50%, #fff 0, var(--foam) 46%); }
 .hero-copy { position: absolute; left: var(--gutter); top: 50%; transform: translateY(-46%); width: min(620px, 46vw); display: grid; gap: 20px; z-index: 5; }
 .hero-copy .lede { max-width: 40ch; font-size: 1.08rem; }

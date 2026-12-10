@@ -105,7 +105,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 @media (max-width: 720px) { .alt-rule { display: none; } .alt { top: auto; bottom: 14px; transform: none; } }
 
 /* ---------- hero ---------- */
-.hero { height: 240vh; height: 240svh; position: relative; }
+.hero { height: 190vh; height: 190svh; position: relative; }
 .hero-stage { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; background: var(--sky); }
 .layer, .layer > .in { position: absolute; inset: 0; will-change: transform; }
 .layer { pointer-events: none; }
@@ -193,27 +193,28 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 .marquee span:nth-of-type(3n + 2) { font-family: var(--serif); font-weight: 400; font-style: italic; text-transform: none; color: var(--peach); }
 .marquee i { width: 16px; height: 16px; border-radius: 50%; background: var(--coral); flex: none; }
 
-/* ---------- morning (horizontal) ---------- */
-.morning { position: relative; height: 420vh; }
-.morning-stage { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; display: flex; align-items: center; padding-top: 70px; }
-.morning-track { display: flex; align-items: center; gap: clamp(40px, 7vw, 120px); padding: 0 var(--gutter); width: max-content; will-change: transform; }
-.panel { position: relative; flex: none; width: min(74vw, 460px); display: grid; gap: 18px; }
-.panel-intro { width: min(82vw, 520px); gap: 20px; }
-.panel-intro p:last-child { max-width: 40ch; color: var(--soft); }
-.panel figure { position: relative; aspect-ratio: 4 / 5; max-height: 52vh; max-height: 52svh; width: 100%; overflow: hidden; border-radius: 28px; box-shadow: 0 40px 60px -40px rgba(20, 35, 90, 0.5); }
-.panel figure img { position: absolute; top: 0; left: 0; height: 100%; width: 124%; max-width: none; object-fit: cover; will-change: transform; }
-.panel .time {
-  position: absolute; z-index: 2; top: -0.55em; right: -0.35em;
-  font-family: var(--display); font-weight: 800; font-stretch: 75%; font-size: clamp(4rem, 9vw, 8rem); line-height: 1; letter-spacing: -0.03em;
-  color: transparent; -webkit-text-stroke: 2px var(--coral); font-variant-numeric: tabular-nums;
-  pointer-events: none;
-}
-.panel:nth-child(odd) .time { color: var(--coral); -webkit-text-stroke: 0; mix-blend-mode: multiply; }
-.panel-text { display: grid; gap: 6px; max-width: 40ch; }
-.panel-text p { color: var(--soft); }
-.morning-bar { position: absolute; left: var(--gutter); right: var(--gutter); bottom: 26px; height: 3px; border-radius: 3px; background: rgba(20, 35, 90, 0.12); }
-.morning-bar i { display: block; height: 100%; border-radius: 3px; background: var(--coral); transform-origin: left; transform: scaleX(0); }
-@media (max-height: 640px) { .panel figure { max-height: 46svh; } }
+/* ---------- morning: pick an hour, that moment comes forward ---------- */
+.morning { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(28px, 6vw, 100px); align-items: center; padding: clamp(90px, 15vh, 170px) var(--gutter); }
+.morning-side { display: grid; gap: 20px; }
+.morning-lede { max-width: 40ch; color: var(--soft); }
+.hours { display: grid; gap: 8px; margin-top: 8px; }
+.hour { display: flex; align-items: baseline; gap: 18px; padding: 14px 20px; border: 0; border-radius: 20px; background: rgba(255, 255, 255, 0.6); color: var(--ink); font: inherit; text-align: left; cursor: pointer; transition: background 0.25s ease, transform 0.35s cubic-bezier(0.2, 0.9, 0.2, 1), color 0.25s ease; }
+.hour b { font-family: var(--display); font-weight: 800; font-stretch: 75%; font-size: clamp(1.6rem, 2.6vw, 2.3rem); line-height: 1; font-variant-numeric: tabular-nums; color: var(--coral); transition: color 0.25s ease; }
+.hour span { font-weight: 600; }
+.hour:hover { background: #fff; transform: translateX(6px); }
+.hour.is-on { background: var(--blue); color: #fff; transform: translateX(14px); box-shadow: 0 24px 40px -26px rgba(20, 35, 90, 0.8); }
+.hour.is-on b { color: #fff; }
+.moments { display: grid; justify-items: center; }
+.moment { grid-area: 1 / 1; position: relative; width: min(100%, 440px); display: grid; gap: 18px; opacity: 0; visibility: hidden; transform: translateY(30px) rotate(3deg) scale(0.93); transition: opacity 0.35s ease, transform 0.65s cubic-bezier(0.2, 0.9, 0.2, 1), visibility 0s 0.35s; }
+.moment.is-on { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; z-index: 1; }
+.moment figure { position: relative; aspect-ratio: 4 / 5; max-height: 62vh; overflow: hidden; border-radius: 28px; box-shadow: 0 40px 60px -40px rgba(20, 35, 90, 0.5); }
+.moment figure img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.18); transition: transform 1.5s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.moment.is-on figure img { transform: scale(1); }
+.moment .time { position: absolute; z-index: 2; top: -0.5em; right: -0.3em; font-family: var(--display); font-weight: 800; font-stretch: 75%; font-size: clamp(4rem, 9vw, 8rem); line-height: 1; letter-spacing: -0.03em; color: var(--coral); mix-blend-mode: multiply; font-variant-numeric: tabular-nums; pointer-events: none; transform: translateX(60px); transition: transform 0.9s cubic-bezier(0.2, 0.9, 0.2, 1); }
+.moment.is-on .time { transform: none; }
+.moment-text { display: grid; gap: 6px; max-width: 40ch; }
+.moment-text p { color: var(--soft); }
+@media (max-width: 860px) { .morning { grid-template-columns: 1fr; } .hours { grid-template-columns: 1fr 1fr; } .hour { flex-direction: column; gap: 4px; padding: 12px 14px; } .hour:hover, .hour.is-on { transform: none; } .moment .time { right: 0; } }
 
 /* ---------- light ---------- */
 .section-head { display: grid; gap: 14px; padding: 0 var(--gutter); max-width: 900px; }
@@ -314,8 +315,6 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition-duration: 0.01ms !important; }
   .hero { height: auto; }
-  .morning { height: auto; }
-  .morning-stage { position: static; height: auto; overflow-x: auto; padding: 80px 0; }
   .scroll-cue { display: none; }
 }
 
