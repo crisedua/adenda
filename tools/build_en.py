@@ -96,7 +96,7 @@ def main():
         html = html.replace('property="og:image" content="%s%sog.jpg"' % (SITE, p), 'property="og:image" content="%sen/%sog.jpg"' % (SITE, p))
         html = re.sub(r'(wa\.me/\d+\?text=)[^"]*', lambda m: m.group(1) + tr['__wa__' + p], html)
         es_href = '../' * (1 + p.count('/')) + p
-        html = re.sub(r'<nav class="lang".*?</nav>', '<nav class="lang" aria-label="Language"><a href="%s" hreflang="es" aria-label="Ver en español">ES</a><a class="is-on" href="./" hreflang="en" aria-current="true">EN</a></nav>' % es_href, html, flags=re.S)
+        html = re.sub(r'<div class="lang".*?</div>', '<div class="lang" role="group" aria-label="Language"><a href="%s" hreflang="es" lang="es">Español</a><a class="is-on" href="./" hreflang="en" lang="en" aria-current="true">English</a></div>' % es_href, html, flags=re.S)
         out = os.path.join(ROOT, 'en', p)
         os.makedirs(out, exist_ok=True)
         open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(html)
