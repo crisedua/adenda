@@ -379,3 +379,10 @@ h2 { font-size: clamp(1.9rem, 3.4vw, 3rem); line-height: 1.08; }
 .outro h2 { font-size: clamp(2rem, 4.6vw, 4rem); }
 .work h3 { font-size: clamp(1.8rem, 3vw, 2.6rem); }
 @media (max-width: 600px) { .outro h2 { font-size: clamp(1.6rem, 7vw, 2.2rem); } }
+
+/* quieter service band: straight, smaller, solid text */
+.marquee { padding: 14px 0; transform: none; }
+.marquee-track { gap: 26px; }
+.marquee span { font-weight: 600; font-size: clamp(0.95rem, 1.5vw, 1.25rem); letter-spacing: 0.02em; }
+.marquee span:nth-of-type(3n + 2) { color: #fff; -webkit-text-stroke: 0; }
+.marquee i { width: 8px; height: 8px; border-radius: 3px; }
