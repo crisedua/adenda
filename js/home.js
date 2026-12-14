@@ -6,7 +6,7 @@
 
   /* hero: load sequence, pieces arrive from their own side */
   gsap.from('.hero-copy h1 span', { yPercent: 70, opacity: 0, duration: 1.1, ease: 'power4.out', stagger: 0.12, delay: 0.1 });
-  gsap.from('.hero-copy .eyebrow, .hero-copy .lede, .hero-copy .btn', { y: 24, opacity: 0, duration: 0.9, ease: 'power3.out', stagger: 0.1, delay: 0.5 });
+  gsap.from('.hero-copy .eyebrow, .hero-copy .lede, .hero-actions', { y: 24, opacity: 0, duration: 0.9, ease: 'power3.out', stagger: 0.1, delay: 0.5 });
   gsap.from('.fc img', { scale: 0.4, opacity: 0, duration: 1.1, ease: 'back.out(1.5)', stagger: 0.1, delay: 0.25 });
   gsap.from('.chef img', { xPercent: -50, opacity: 0, duration: 1.2, ease: 'power3.out', delay: 0.4 });
   gsap.from('.woman img', { xPercent: 50, opacity: 0, duration: 1.2, ease: 'power3.out', delay: 0.5 });
