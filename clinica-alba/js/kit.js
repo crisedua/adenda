@@ -23,6 +23,12 @@
       var target = $(a.getAttribute('href'));
       if (!target) return;
       e.preventDefault();
+      /* #top is the fixed header, which has no place in the page to scroll to: go to the very top */
+      if (a.getAttribute('href') === '#top') {
+        if (lenis) lenis.scrollTo(0, { duration: 1.2 });
+        else window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+        return;
+      }
       if (lenis) lenis.scrollTo(target, { duration: 1.6 });
       else target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
     });

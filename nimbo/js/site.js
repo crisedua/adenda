@@ -33,6 +33,7 @@
       var target = $(a.getAttribute('href'));
       if (!target) return;
       e.preventDefault();
+      if (a.getAttribute('href') === '#top') { if (lenis) lenis.scrollTo(0, { duration: 1.2 }); else window.scrollTo(0, 0); return; }
       if (lenis) lenis.scrollTo(target, { duration: 1.6 });
       else target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
     });
