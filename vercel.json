@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "missing": [{ "type": "query", "key": "lang" }],
+      "destination": "/en/",
+      "permanent": false
+    }
+  ]
+}

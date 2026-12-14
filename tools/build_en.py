@@ -90,12 +90,14 @@ def main():
     for p in PAGES:
         html = open(os.path.join(ROOT, p, 'index.html'), encoding='utf-8').read()
         html = translate(html, tr, missing)
+        html = html.replace('href="../?lang=es"', 'href="../"')   # back link: stay on the English home
         html = relink(html, p)
         html = html.replace('<html lang="es">', '<html lang="en">').replace('content="es_CL"', 'content="en_US"')
+        html = html.replace('property="og:url" content="%s?lang=es"' % SITE, 'property="og:url" content="%s"' % SITE)
         html = html.replace('property="og:url" content="%s%s"' % (SITE, p), 'property="og:url" content="%sen/%s"' % (SITE, p))
         html = html.replace('property="og:image" content="%s%sog.jpg"' % (SITE, p), 'property="og:image" content="%sen/%sog.jpg"' % (SITE, p))
         html = re.sub(r'(wa\.me/\d+\?text=)[^"]*', lambda m: m.group(1) + tr['__wa__' + p], html)
-        es_href = '../' * (1 + p.count('/')) + p
+        es_href = '../' * (1 + p.count('/')) + (p or '?lang=es')   # the root address opens English, so Spanish home needs ?lang=es
         html = re.sub(r'<div class="lang".*?</div>', '<div class="lang" role="group" aria-label="Language"><a href="%s" hreflang="es" lang="es">Español</a><a class="is-on" href="./" hreflang="en" lang="en" aria-current="true">English</a></div>' % es_href, html, flags=re.S)
         if not p:   # home thumbnails: use the English previews of the example sites
             html = re.sub(r'src="\.\./([a-z-]+)/og\.jpg"', r'src="\1/og.jpg"', html)
