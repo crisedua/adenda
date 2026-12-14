@@ -20,16 +20,16 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/home.css?v=13">
+<link rel="stylesheet" href="css/home.css?v=15">
 </head>
 <body>
 
 <header class="nav" id="top">
   <a class="brand" href="#top" aria-label="Adenda, volver al inicio"><i></i><span>Adenda</span></a>
-  <nav class="nav-links" aria-label="Secciones">
-    <a href="#servicios">Servicios</a>
-    <a href="#geo">Qué es GEO</a>
-    <a href="#proceso">Cómo trabajamos</a>
+  <nav class="nav-links" aria-label="Servicios">
+    <a href="#web">Diseño web</a>
+    <a href="#anuncios">Anuncios con IA</a>
+    <a href="#apps">Apps con IA</a>
     <a href="#ejemplos">Ejemplos</a>
   </nav>
   <div class="nav-right">
@@ -41,111 +41,86 @@
 
 <main>
 
-<!-- HERO: todo flota en capas y se abre al hacer scroll -->
-<section class="hero" aria-label="Introducción">
-  <div class="hero-stage" data-stage="46">
-    <div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div>
-
-    <div class="fl fc fc1" data-depth="0.5"><img src="nimbo/assets/scene-1.webp" alt="" width="896" height="1120"></div>
-    <div class="fl fc fc2" data-depth="0.8"><img src="casa-alerce/assets/casa-dia.webp" alt="" width="1344" height="752"></div>
-    <div class="fl fc fc3" data-depth="1.1"><img src="mar-de-fondo/assets/pescado.webp" alt="" width="896" height="1120"></div>
-    <div class="fl fc fc4" data-depth="0.9"><img src="clinica-alba/assets/recepcion.webp" alt="" width="1344" height="752"></div>
-    <div class="fl cut balloon" data-depth="1.4"><img src="nimbo/assets/balloon.webp" alt="" width="700" height="1033"></div>
-
-    <div class="hero-copy">
-      <p class="eyebrow">Sitios web · GEO · Anuncios · Apps con IA</p>
-      <h1><span>Que te encuentren.</span> <span>Que <em>te elijan.</em></span></h1>
-      <p class="lede">Rediseñamos tu sitio para que se vea así y para que Google, ChatGPT y Gemini lo entiendan y te recomienden. También creamos anuncios y apps con IA para tu negocio.</p>
-      <div class="hero-actions"><a class="btn" href="#servicios">Ver servicios</a><a class="link" href="#ejemplos">Ver ejemplos</a></div>
-    </div>
-
-    <div class="fl cut chef" data-depth="2"><img src="mar-de-fondo/assets/chef.webp" alt="Cocinero riendo con medio limón, del ejemplo de restaurante" width="848" height="999"></div>
-    <div class="fl cut woman" data-depth="2.4"><img src="nimbo/assets/person.webp" alt="Pasajera mirando el cielo, del ejemplo de turismo" width="843" height="1062"></div>
-    <div class="fl cut lemon" data-depth="3"><img src="mar-de-fondo/assets/limon.webp" alt="" width="360" height="370"></div>
-    <div class="fl cut aji" data-depth="2.8"><img src="mar-de-fondo/assets/aji.webp" alt="" width="420" height="415"></div>
-    <p class="scroll-cue" aria-hidden="true"><i></i>Baja</p>
+<!-- HERO: los tres servicios, arriba de todo -->
+<section class="hero" id="servicios" aria-label="Servicios">
+  <div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div>
+  <div class="hero-copy">
+    <p class="eyebrow">Adenda · Servicios con IA para tu negocio</p>
+    <h1><span>Web, anuncios y apps</span> <span><em>hechos con IA.</em></span></h1>
+    <p class="lede">Tres servicios para que te encuentren, te elijan y trabajes menos. Parte por el que necesitas hoy.</p>
   </div>
-</section>
-
-<!-- FRASE -->
-<section class="statement" aria-label="Por qué ahora">
-  <p class="reveal">Hoy la gente busca en Google y también le pregunta a la IA qué negocio elegir. Si tu sitio no está listo para los dos, <em>la IA recomienda a otro.</em></p>
-</section>
-
-<!-- SERVICIOS -->
-<section class="services" id="servicios" aria-label="Servicios">
-  <header class="section-head" data-rise>
-    <p class="eyebrow">Servicios</p>
-    <h2>Tres cosas, <em>bien hechas.</em></h2>
-    <p>Puedes partir por una y sumar las otras cuando tenga sentido.</p>
-  </header>
-
   <div class="svc-grid">
-    <article class="svc s-web" data-rise>
-      <div class="svc-art tilt" aria-hidden="true">
-        <span class="art-bg"><img src="casa-alerce/assets/casa-dia.webp" alt="" width="1344" height="752" loading="lazy"></span>
-        <img class="art-pop" src="casa-alerce/assets/agente.webp" alt="" width="812" height="975" loading="lazy">
-        <span class="art-tag t1">schema.org</span><span class="art-tag t2">FAQ</span><span class="art-tag t3">0,9 s</span>
-      </div>
-      <p class="svc-n">01</p>
-      <h3>Sitio web mejorado + GEO</h3>
-      <p>Rediseñamos tu sitio con capas, profundidad y movimiento, y lo preparamos para que lo lean y lo citen los buscadores con IA.</p>
-      <ul>
-        <li>Diseño nuevo, rápido y pensado para el celular</li>
-        <li>Textos que responden lo que tus clientes preguntan</li>
-        <li>Datos estructurados para Google y la IA</li>
-        <li>En español, inglés o los dos</li>
-      </ul>
-      <a class="svc-link" href="#geo">Qué es GEO</a>
-    </article>
-
-    <article class="svc s-ads" data-rise>
-      <div class="svc-art tilt" aria-hidden="true">
-        <span class="ad ad1"><img src="mar-de-fondo/assets/ceviche-plato.webp" alt="" width="800" height="820" loading="lazy"><b>Variante A</b></span>
-        <span class="ad ad2"><img src="clinica-alba/assets/paciente-2.webp" alt="" width="896" height="1120" loading="lazy"><b>Variante B</b></span>
-        <span class="ad ad3"><img src="casa-alerce/assets/casa-tarde.webp" alt="" width="1344" height="752" loading="lazy"><b>Variante C</b><i>Gana</i></span>
-      </div>
-      <p class="svc-n">02</p>
-      <h3>Anuncios optimizados con IA</h3>
-      <p>Creamos imágenes, videos y textos para tus anuncios con IA, probamos varias versiones y dejamos corriendo las que traen clientes.</p>
-      <ul>
-        <li>Para Instagram, Facebook, Google y TikTok</li>
-        <li>Varias versiones de cada anuncio para comparar</li>
-        <li>Fotos y videos de tu producto sin sesión de fotos</li>
-        <li>Reporte simple: qué funcionó y qué no</li>
-      </ul>
-      <a class="svc-link" href="https://wa.me/56975387007?text=Hola%2C%20vi%20adenda.pro%20y%20quiero%20conversar%20sobre%20mi%20negocio." target="_blank" rel="noopener">Consultar por anuncios</a>
-    </article>
-
-    <article class="svc s-apps" data-rise>
-      <div class="svc-art tilt" aria-hidden="true">
-        <span class="phone">
-          <span class="msg in">¿Tienen hora el jueves en la tarde?</span>
-          <span class="msg out">Sí: 16:30 o 18:00. ¿Cuál te acomoda?</span>
-          <span class="msg in">16:30</span>
-          <span class="msg out">Listo, quedó reservada. Te recuerdo el miércoles.</span>
-        </span>
-        <span class="bot-tag">Asistente con IA</span>
-      </div>
-      <p class="svc-n">03</p>
-      <h3>Apps con IA</h3>
-      <p>Herramientas hechas a la medida de tu negocio que se encargan del trabajo repetitivo: responder, agendar, cotizar y ordenar datos.</p>
-      <ul>
-        <li>Asistentes que responden en WhatsApp o en tu sitio</li>
-        <li>Cotizadores, reservas y formularios inteligentes</li>
-        <li>Reportes que se arman solos</li>
-        <li>Conectadas a las planillas y herramientas que ya usas</li>
-      </ul>
-      <a class="svc-link" href="https://wa.me/56975387007?text=Hola%2C%20vi%20adenda.pro%20y%20quiero%20conversar%20sobre%20mi%20negocio." target="_blank" rel="noopener">Contar mi idea</a>
-    </article>
+      <a class="svc s-web" href="#web">
+        <div class="svc-art tilt" aria-hidden="true">
+          <span class="art-bg"><img src="casa-alerce/assets/casa-dia.webp" alt="" width="1344" height="752" loading="lazy"></span>
+          <img class="art-pop" src="casa-alerce/assets/agente.webp" alt="" width="812" height="975" loading="lazy">
+          <span class="art-tag t1">schema.org</span><span class="art-tag t2">FAQ</span><span class="art-tag t3">0,9 s</span>
+        </div>
+        <p class="svc-n">01</p>
+        <h2>Diseño y rediseño web<span class="svc-plus">+ GEO</span></h2>
+        <p>Sitios con capas y movimiento, preparados para que Google y la IA te recomienden.</p>
+        <span class="svc-link">Ver el servicio</span>
+      </a>
+      <a class="svc s-ads" href="#anuncios">
+        <div class="svc-art tilt" aria-hidden="true">
+          <span class="ad ad1"><img src="mar-de-fondo/assets/ceviche-plato.webp" alt="" width="800" height="820" loading="lazy"><b>Variante A</b></span>
+          <span class="ad ad2"><img src="clinica-alba/assets/paciente-2.webp" alt="" width="896" height="1120" loading="lazy"><b>Variante B</b></span>
+          <span class="ad ad3"><img src="casa-alerce/assets/casa-tarde.webp" alt="" width="1344" height="752" loading="lazy"><b>Variante C</b><i>Gana</i></span>
+        </div>
+        <p class="svc-n">02</p>
+        <h2>Anuncios con IA</h2>
+        <p>Te asesoramos y los creamos: imágenes, videos y textos que traen clientes.</p>
+        <span class="svc-link">Ver el servicio</span>
+      </a>
+      <a class="svc s-apps" href="#apps">
+        <div class="svc-art tilt" aria-hidden="true">
+          <span class="phone">
+            <span class="msg in">¿Tienen hora el jueves en la tarde?</span>
+            <span class="msg out">Sí: 16:30 o 18:00. ¿Cuál te acomoda?</span>
+            <span class="msg in">16:30</span>
+            <span class="msg out">Listo, quedó reservada. Te recuerdo el miércoles.</span>
+          </span>
+          <span class="bot-tag">Asistente con IA</span>
+        </div>
+        <p class="svc-n">03</p>
+        <h2>Apps con IA</h2>
+        <p>Asistentes y herramientas a tu medida que hacen el trabajo repetitivo.</p>
+        <span class="svc-link">Ver el servicio</span>
+      </a>
   </div>
 </section>
 
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span>sitios web</span><i></i><span>GEO</span><i></i><span>anuncios con IA</span><i></i><span>apps con IA</span><i></i><span>sitios web</span><i></i><span>GEO</span><i></i><span>anuncios con IA</span><i></i><span>apps con IA</span><i></i>
+    <span>diseño web</span><i></i><span>GEO</span><i></i><span>anuncios con IA</span><i></i><span>apps con IA</span><i></i><span>diseño web</span><i></i><span>GEO</span><i></i><span>anuncios con IA</span><i></i><span>apps con IA</span><i></i>
   </div>
 </div>
+
+<!-- 01 WEB -->
+<section class="detail d-web" id="web" aria-label="Diseño y rediseño web">
+  <div class="detail-text" data-rise>
+    <p class="kind"><span>01</span> Sitios web</p>
+    <h2>Diseño y rediseño web, <em>listo para la IA.</em></h2>
+    <p>Hacemos tu sitio desde cero o rediseñamos el que tienes, con capas, profundidad y movimiento. Y lo preparamos con GEO para que lo lean y lo citen los buscadores con IA.</p>
+    <ul class="ticks">
+      <li>Diseño nuevo, rápido y pensado para el celular</li>
+      <li>Textos que responden lo que tus clientes preguntan</li>
+      <li>Datos estructurados para Google y la IA</li>
+      <li>En español, inglés o los dos</li>
+    </ul>
+    <div class="detail-actions"><a class="btn" href="#ejemplos">Ver ejemplos</a><a class="link" href="#geo">Qué es GEO</a></div>
+  </div>
+  <div class="thumbs" data-rise>
+    <a class="thumb" href="nimbo/"><img src="nimbo/og.jpg" alt="Sitio de ejemplo Nimbo" width="1200" height="630" loading="lazy"><b>Turismo</b></a>
+    <a class="thumb" href="casa-alerce/"><img src="casa-alerce/og.jpg" alt="Sitio de ejemplo Casa Alerce" width="1200" height="630" loading="lazy"><b>Inmobiliaria</b></a>
+    <a class="thumb" href="mar-de-fondo/"><img src="mar-de-fondo/og.jpg" alt="Sitio de ejemplo Mar de Fondo" width="1200" height="630" loading="lazy"><b>Restaurante</b></a>
+    <a class="thumb" href="clinica-alba/"><img src="clinica-alba/og.jpg" alt="Sitio de ejemplo Clínica Alba" width="1200" height="630" loading="lazy"><b>Clínica</b></a>
+  </div>
+</section>
+
+<section class="statement" aria-label="Por qué ahora">
+  <p class="reveal">Hoy la gente busca en Google y también le pregunta a la IA qué negocio elegir. Si tu sitio no está listo para los dos, <em>la IA recomienda a otro.</em></p>
+</section>
 
 <!-- GEO -->
 <section class="geo" id="geo" aria-label="Qué es GEO">
@@ -197,6 +172,52 @@
       <li><b>Pruebas reales.</b> Le preguntamos a ChatGPT, Gemini y Perplexity por tu rubro antes y después, y te mostramos qué cambió.</li>
     </ol>
   </div>
+</section>
+
+<!-- 02 ANUNCIOS -->
+<section class="detail d-ads" id="anuncios" aria-label="Anuncios con IA">
+  <div class="detail-text" data-rise>
+    <p class="kind"><span>02</span> Anuncios con IA</p>
+    <h2>Te asesoramos <em>y los creamos.</em></h2>
+    <p>Puedes pedir solo la asesoría, solo la creación o las dos. Trabajamos con Instagram, Facebook, Google y TikTok.</p>
+    <div class="detail-actions"><a class="btn" href="https://wa.me/56975387007?text=Hola%2C%20vi%20adenda.pro%20y%20quiero%20conversar%20sobre%20mi%20negocio." target="_blank" rel="noopener">Consultar por anuncios</a></div>
+  </div>
+  <div class="duo" data-rise>
+    <div class="box">
+      <h3>Asesoría</h3>
+      <ul class="ticks">
+        <li>Revisamos los anuncios que ya tienes</li>
+        <li>Dónde anunciar, a quién y con cuánto partir</li>
+        <li>Plan de pruebas simple, semana a semana</li>
+        <li>Reporte claro: qué funcionó y qué no</li>
+      </ul>
+    </div>
+    <div class="box box-on">
+      <h3>Creación</h3>
+      <ul class="ticks">
+        <li>Imágenes y videos de tu producto hechos con IA</li>
+        <li>Varias versiones de cada anuncio para comparar</li>
+        <li>Textos en español e inglés</li>
+        <li>Sin sesión de fotos ni estudio</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 03 APPS -->
+<section class="detail d-apps" id="apps" aria-label="Apps con IA">
+  <div class="detail-text" data-rise>
+    <p class="kind"><span>03</span> Apps con IA</p>
+    <h2>Herramientas <em>a tu medida.</em></h2>
+    <p>Apps hechas para tu negocio que se encargan del trabajo repetitivo: responder, agendar, cotizar y ordenar datos.</p>
+    <div class="detail-actions"><a class="btn" href="https://wa.me/56975387007?text=Hola%2C%20vi%20adenda.pro%20y%20quiero%20conversar%20sobre%20mi%20negocio." target="_blank" rel="noopener">Contar mi idea</a></div>
+  </div>
+  <ul class="app-list" data-rise>
+    <li><b>Asistentes</b> que responden en WhatsApp o en tu sitio, a cualquier hora</li>
+    <li><b>Reservas y cotizadores</b> que atienden solos y te avisan</li>
+    <li><b>Reportes</b> que se arman solos con tus datos</li>
+    <li><b>Conexiones</b> con las planillas y herramientas que ya usas</li>
+  </ul>
 </section>
 
 <!-- PROCESO -->
@@ -309,6 +330,6 @@
 <script src="vendor/ScrollTrigger.min.js"></script>
 <script src="vendor/lenis.min.js"></script>
 <script src="js/kit.js?v=6"></script>
-<script src="js/home.js?v=11"></script>
+<script src="js/home.js?v=14"></script>
 </body>
 </html>

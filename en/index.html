@@ -20,16 +20,16 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/home.css?v=13">
+<link rel="stylesheet" href="../css/home.css?v=15">
 </head>
 <body>
 
 <header class="nav" id="top">
   <a class="brand" href="#top" aria-label="Adenda, back to top"><i></i><span>Adenda</span></a>
-  <nav class="nav-links" aria-label="Sections">
-    <a href="#servicios">Services</a>
-    <a href="#geo">What is GEO</a>
-    <a href="#proceso">How we work</a>
+  <nav class="nav-links" aria-label="Services">
+    <a href="#web">Web design</a>
+    <a href="#anuncios">AI ads</a>
+    <a href="#apps">AI apps</a>
     <a href="#ejemplos">Examples</a>
   </nav>
   <div class="nav-right">
@@ -41,111 +41,86 @@
 
 <main>
 
-<!-- HERO: todo flota en capas y se abre al hacer scroll -->
-<section class="hero" aria-label="Introduction">
-  <div class="hero-stage" data-stage="46">
-    <div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div>
-
-    <div class="fl fc fc1" data-depth="0.5"><img src="../nimbo/assets/scene-1.webp" alt="" width="896" height="1120"></div>
-    <div class="fl fc fc2" data-depth="0.8"><img src="../casa-alerce/assets/casa-dia.webp" alt="" width="1344" height="752"></div>
-    <div class="fl fc fc3" data-depth="1.1"><img src="../mar-de-fondo/assets/pescado.webp" alt="" width="896" height="1120"></div>
-    <div class="fl fc fc4" data-depth="0.9"><img src="../clinica-alba/assets/recepcion.webp" alt="" width="1344" height="752"></div>
-    <div class="fl cut balloon" data-depth="1.4"><img src="../nimbo/assets/balloon.webp" alt="" width="700" height="1033"></div>
-
-    <div class="hero-copy">
-      <p class="eyebrow">Websites · GEO · Ads · AI apps</p>
-      <h1><span>Get found.</span> <span>Get <em>chosen.</em></span></h1>
-      <p class="lede">We redesign your site so it looks like this, and so Google, ChatGPT and Gemini understand it and recommend you. We also build AI ads and AI apps for your business.</p>
-      <div class="hero-actions"><a class="btn" href="#servicios">See services</a><a class="link" href="#ejemplos">See examples</a></div>
-    </div>
-
-    <div class="fl cut chef" data-depth="2"><img src="../mar-de-fondo/assets/chef.webp" alt="Chef laughing with half a lemon, from the restaurant example" width="848" height="999"></div>
-    <div class="fl cut woman" data-depth="2.4"><img src="../nimbo/assets/person.webp" alt="Passenger looking at the sky, from the tourism example" width="843" height="1062"></div>
-    <div class="fl cut lemon" data-depth="3"><img src="../mar-de-fondo/assets/limon.webp" alt="" width="360" height="370"></div>
-    <div class="fl cut aji" data-depth="2.8"><img src="../mar-de-fondo/assets/aji.webp" alt="" width="420" height="415"></div>
-    <p class="scroll-cue" aria-hidden="true"><i></i>Scroll</p>
+<!-- HERO: los tres servicios, arriba de todo -->
+<section class="hero" id="servicios" aria-label="Services">
+  <div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div>
+  <div class="hero-copy">
+    <p class="eyebrow">Adenda · AI services for your business</p>
+    <h1><span>Websites, ads and apps</span> <span><em>built with AI.</em></span></h1>
+    <p class="lede">Three services so you get found, get chosen and work less. Start with the one you need today.</p>
   </div>
-</section>
-
-<!-- FRASE -->
-<section class="statement" aria-label="Why now">
-  <p class="reveal">Today people search on Google and also ask AI which business to choose. If your site isn't ready for both, <em>AI recommends someone else.</em></p>
-</section>
-
-<!-- SERVICIOS -->
-<section class="services" id="servicios" aria-label="Services">
-  <header class="section-head" data-rise>
-    <p class="eyebrow">Services</p>
-    <h2>Three things, <em>done well.</em></h2>
-    <p>Start with one and add the others when it makes sense.</p>
-  </header>
-
   <div class="svc-grid">
-    <article class="svc s-web" data-rise>
-      <div class="svc-art tilt" aria-hidden="true">
-        <span class="art-bg"><img src="../casa-alerce/assets/casa-dia.webp" alt="" width="1344" height="752" loading="lazy"></span>
-        <img class="art-pop" src="../casa-alerce/assets/agente.webp" alt="" width="812" height="975" loading="lazy">
-        <span class="art-tag t1">schema.org</span><span class="art-tag t2">FAQ</span><span class="art-tag t3">0.9 s</span>
-      </div>
-      <p class="svc-n">01</p>
-      <h3>Website upgrade + GEO</h3>
-      <p>We redesign your site with layers, depth and motion, and prepare it so AI search engines can read it and cite it.</p>
-      <ul>
-        <li>New design, fast and built for mobile</li>
-        <li>Copy that answers what your customers ask</li>
-        <li>Structured data for Google and AI</li>
-        <li>In English, Spanish or both</li>
-      </ul>
-      <a class="svc-link" href="#geo">What is GEO</a>
-    </article>
-
-    <article class="svc s-ads" data-rise>
-      <div class="svc-art tilt" aria-hidden="true">
-        <span class="ad ad1"><img src="../mar-de-fondo/assets/ceviche-plato.webp" alt="" width="800" height="820" loading="lazy"><b>Version A</b></span>
-        <span class="ad ad2"><img src="../clinica-alba/assets/paciente-2.webp" alt="" width="896" height="1120" loading="lazy"><b>Version B</b></span>
-        <span class="ad ad3"><img src="../casa-alerce/assets/casa-tarde.webp" alt="" width="1344" height="752" loading="lazy"><b>Version C</b><i>Winner</i></span>
-      </div>
-      <p class="svc-n">02</p>
-      <h3>AI-optimized ads</h3>
-      <p>We create images, videos and copy for your ads with AI, test several versions and keep running the ones that bring in customers.</p>
-      <ul>
-        <li>For Instagram, Facebook, Google and TikTok</li>
-        <li>Several versions of each ad to compare</li>
-        <li>Photos and videos of your product without a photo shoot</li>
-        <li>A simple report: what worked and what didn't</li>
-      </ul>
-      <a class="svc-link" href="https://wa.me/56975387007?text=Hi%2C%20I%20saw%20adenda.pro%20and%20I%27d%20like%20to%20talk%20about%20my%20business." target="_blank" rel="noopener">Ask about ads</a>
-    </article>
-
-    <article class="svc s-apps" data-rise>
-      <div class="svc-art tilt" aria-hidden="true">
-        <span class="phone">
-          <span class="msg in">Do you have an opening Thursday afternoon?</span>
-          <span class="msg out">Yes: 4:30 or 6:00 pm. Which works for you?</span>
-          <span class="msg in">16:30</span>
-          <span class="msg out">Done, it's booked. I'll remind you on Wednesday.</span>
-        </span>
-        <span class="bot-tag">AI assistant</span>
-      </div>
-      <p class="svc-n">03</p>
-      <h3>AI apps</h3>
-      <p>Tools built for your business that take care of the repetitive work: answering, scheduling, quoting and organizing data.</p>
-      <ul>
-        <li>Assistants that answer on WhatsApp or on your site</li>
-        <li>Quote builders, bookings and smart forms</li>
-        <li>Reports that build themselves</li>
-        <li>Connected to the spreadsheets and tools you already use</li>
-      </ul>
-      <a class="svc-link" href="https://wa.me/56975387007?text=Hi%2C%20I%20saw%20adenda.pro%20and%20I%27d%20like%20to%20talk%20about%20my%20business." target="_blank" rel="noopener">Tell us your idea</a>
-    </article>
+      <a class="svc s-web" href="#web">
+        <div class="svc-art tilt" aria-hidden="true">
+          <span class="art-bg"><img src="../casa-alerce/assets/casa-dia.webp" alt="" width="1344" height="752" loading="lazy"></span>
+          <img class="art-pop" src="../casa-alerce/assets/agente.webp" alt="" width="812" height="975" loading="lazy">
+          <span class="art-tag t1">schema.org</span><span class="art-tag t2">FAQ</span><span class="art-tag t3">0.9 s</span>
+        </div>
+        <p class="svc-n">01</p>
+        <h2>Web design and redesign<span class="svc-plus">+ GEO</span></h2>
+        <p>Sites with layers and motion, ready for Google and AI to recommend you.</p>
+        <span class="svc-link">See the service</span>
+      </a>
+      <a class="svc s-ads" href="#anuncios">
+        <div class="svc-art tilt" aria-hidden="true">
+          <span class="ad ad1"><img src="../mar-de-fondo/assets/ceviche-plato.webp" alt="" width="800" height="820" loading="lazy"><b>Version A</b></span>
+          <span class="ad ad2"><img src="../clinica-alba/assets/paciente-2.webp" alt="" width="896" height="1120" loading="lazy"><b>Version B</b></span>
+          <span class="ad ad3"><img src="../casa-alerce/assets/casa-tarde.webp" alt="" width="1344" height="752" loading="lazy"><b>Version C</b><i>Winner</i></span>
+        </div>
+        <p class="svc-n">02</p>
+        <h2>AI ads</h2>
+        <p>We advise you and we create them: images, videos and copy that bring in customers.</p>
+        <span class="svc-link">See the service</span>
+      </a>
+      <a class="svc s-apps" href="#apps">
+        <div class="svc-art tilt" aria-hidden="true">
+          <span class="phone">
+            <span class="msg in">Do you have an opening Thursday afternoon?</span>
+            <span class="msg out">Yes: 4:30 or 6:00 pm. Which works for you?</span>
+            <span class="msg in">16:30</span>
+            <span class="msg out">Done, it's booked. I'll remind you on Wednesday.</span>
+          </span>
+          <span class="bot-tag">AI assistant</span>
+        </div>
+        <p class="svc-n">03</p>
+        <h2>AI apps</h2>
+        <p>Custom assistants and tools that handle the repetitive work.</p>
+        <span class="svc-link">See the service</span>
+      </a>
   </div>
 </section>
 
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span>websites</span><i></i><span>GEO</span><i></i><span>AI ads</span><i></i><span>AI apps</span><i></i><span>websites</span><i></i><span>GEO</span><i></i><span>AI ads</span><i></i><span>AI apps</span><i></i>
+    <span>web design</span><i></i><span>GEO</span><i></i><span>AI ads</span><i></i><span>AI apps</span><i></i><span>web design</span><i></i><span>GEO</span><i></i><span>AI ads</span><i></i><span>AI apps</span><i></i>
   </div>
 </div>
+
+<!-- 01 WEB -->
+<section class="detail d-web" id="web" aria-label="Web design and redesign">
+  <div class="detail-text" data-rise>
+    <p class="kind"><span>01</span> Websites</p>
+    <h2>Web design and redesign, <em>ready for AI.</em></h2>
+    <p>We build your site from scratch or redesign the one you have, with layers, depth and motion. And we prepare it with GEO so AI search engines can read it and cite it.</p>
+    <ul class="ticks">
+      <li>New design, fast and built for mobile</li>
+      <li>Copy that answers what your customers ask</li>
+      <li>Structured data for Google and AI</li>
+      <li>In English, Spanish or both</li>
+    </ul>
+    <div class="detail-actions"><a class="btn" href="#ejemplos">See examples</a><a class="link" href="#geo">What is GEO</a></div>
+  </div>
+  <div class="thumbs" data-rise>
+    <a class="thumb" href="nimbo/"><img src="nimbo/og.jpg" alt="Nimbo example site" width="1200" height="630" loading="lazy"><b>Tourism</b></a>
+    <a class="thumb" href="casa-alerce/"><img src="casa-alerce/og.jpg" alt="Casa Alerce example site" width="1200" height="630" loading="lazy"><b>Real estate</b></a>
+    <a class="thumb" href="mar-de-fondo/"><img src="mar-de-fondo/og.jpg" alt="Mar de Fondo example site" width="1200" height="630" loading="lazy"><b>Restaurant</b></a>
+    <a class="thumb" href="clinica-alba/"><img src="clinica-alba/og.jpg" alt="Clínica Alba example site" width="1200" height="630" loading="lazy"><b>Clinic</b></a>
+  </div>
+</section>
+
+<section class="statement" aria-label="Why now">
+  <p class="reveal">Today people search on Google and also ask AI which business to choose. If your site isn't ready for both, <em>AI recommends someone else.</em></p>
+</section>
 
 <!-- GEO -->
 <section class="geo" id="geo" aria-label="What is GEO">
@@ -197,6 +172,52 @@
       <li><b>Real tests.</b> We ask ChatGPT, Gemini and Perplexity about your industry before and after, and show you what changed.</li>
     </ol>
   </div>
+</section>
+
+<!-- 02 ANUNCIOS -->
+<section class="detail d-ads" id="anuncios" aria-label="AI ads">
+  <div class="detail-text" data-rise>
+    <p class="kind"><span>02</span> AI ads</p>
+    <h2>We advise you <em>and we create them.</em></h2>
+    <p>You can ask for just the advice, just the creation, or both. We work with Instagram, Facebook, Google and TikTok.</p>
+    <div class="detail-actions"><a class="btn" href="https://wa.me/56975387007?text=Hi%2C%20I%20saw%20adenda.pro%20and%20I%27d%20like%20to%20talk%20about%20my%20business." target="_blank" rel="noopener">Ask about ads</a></div>
+  </div>
+  <div class="duo" data-rise>
+    <div class="box">
+      <h3>Advice</h3>
+      <ul class="ticks">
+        <li>We review the ads you already run</li>
+        <li>Where to advertise, to whom, and how much to start with</li>
+        <li>A simple testing plan, week by week</li>
+        <li>A clear report: what worked and what didn't</li>
+      </ul>
+    </div>
+    <div class="box box-on">
+      <h3>Creation</h3>
+      <ul class="ticks">
+        <li>AI-made images and videos of your product</li>
+        <li>Several versions of each ad to compare</li>
+        <li>Copy in English and Spanish</li>
+        <li>No photo shoot or studio needed</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 03 APPS -->
+<section class="detail d-apps" id="apps" aria-label="AI apps">
+  <div class="detail-text" data-rise>
+    <p class="kind"><span>03</span> AI apps</p>
+    <h2>Tools <em>made for you.</em></h2>
+    <p>Apps built for your business that take care of the repetitive work: answering, scheduling, quoting and organizing data.</p>
+    <div class="detail-actions"><a class="btn" href="https://wa.me/56975387007?text=Hi%2C%20I%20saw%20adenda.pro%20and%20I%27d%20like%20to%20talk%20about%20my%20business." target="_blank" rel="noopener">Tell us your idea</a></div>
+  </div>
+  <ul class="app-list" data-rise>
+    <li><b>Assistants</b> that answer on WhatsApp or on your site, at any hour</li>
+    <li><b>Bookings and quote builders</b> that run on their own and notify you</li>
+    <li><b>Reports</b> that build themselves from your data</li>
+    <li><b>Connections</b> with the spreadsheets and tools you already use</li>
+  </ul>
 </section>
 
 <!-- PROCESO -->
@@ -309,6 +330,6 @@
 <script src="../vendor/ScrollTrigger.min.js"></script>
 <script src="../vendor/lenis.min.js"></script>
 <script src="../js/kit.js?v=6"></script>
-<script src="../js/home.js?v=11"></script>
+<script src="../js/home.js?v=14"></script>
 </body>
 </html>

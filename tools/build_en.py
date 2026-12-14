@@ -97,6 +97,8 @@ def main():
         html = re.sub(r'(wa\.me/\d+\?text=)[^"]*', lambda m: m.group(1) + tr['__wa__' + p], html)
         es_href = '../' * (1 + p.count('/')) + p
         html = re.sub(r'<div class="lang".*?</div>', '<div class="lang" role="group" aria-label="Language"><a href="%s" hreflang="es" lang="es">Español</a><a class="is-on" href="./" hreflang="en" lang="en" aria-current="true">English</a></div>' % es_href, html, flags=re.S)
+        if not p:   # home thumbnails: use the English previews of the example sites
+            html = re.sub(r'src="\.\./([a-z-]+)/og\.jpg"', r'src="\1/og.jpg"', html)
         out = os.path.join(ROOT, 'en', p)
         os.makedirs(out, exist_ok=True)
         open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(html)

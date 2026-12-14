@@ -4,34 +4,10 @@
   if (!Kit.on) return;
   var $ = Kit.$, $$ = Kit.$$;
 
-  /* hero: load sequence, pieces arrive from their own side */
-  gsap.from('.hero-copy h1 span', { yPercent: 70, opacity: 0, duration: 1.1, ease: 'power4.out', stagger: 0.12, delay: 0.1 });
-  gsap.from('.hero-copy .eyebrow, .hero-copy .lede, .hero-actions', { y: 24, opacity: 0, duration: 0.9, ease: 'power3.out', stagger: 0.1, delay: 0.5 });
-  gsap.from('.fc img', { scale: 0.4, opacity: 0, duration: 1.1, ease: 'back.out(1.5)', stagger: 0.1, delay: 0.25 });
-  gsap.from('.chef img', { xPercent: -50, opacity: 0, duration: 1.2, ease: 'power3.out', delay: 0.4 });
-  gsap.from('.woman img', { xPercent: 50, opacity: 0, duration: 1.2, ease: 'power3.out', delay: 0.5 });
-  gsap.from('.aji img', { scale: 0, rotation: -120, duration: 0.9, ease: 'back.out(2)', delay: 0.9 });
-
-  /* hero: on scroll everything opens outward, like parting a curtain */
-  var out = [
-    ['.fc1', { x: '-34vw', y: '-30vh', rotation: -24 }], ['.fc2', { x: '36vw', y: '-34vh', rotation: 22 }],
-    ['.fc3', { x: '-30vw', y: '46vh', rotation: 26 }], ['.fc4', { x: '30vw', y: '48vh', rotation: -20 }],
-    ['.balloon', { y: '-70vh' }], ['.chef', { x: '-46vw', y: '10vh' }], ['.woman', { x: '48vw', y: '10vh' }],
-    ['.lemon', { x: '-40vw', y: '-50vh', scale: 2.4 }], ['.aji', { x: '40vw', y: '-46vh', rotation: 140, scale: 1.8 }]
-  ];
-  var tl = gsap.timeline({ defaults: { ease: 'power1.in' }, scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom bottom', scrub: 0.7 } });
-  out.forEach(function (o) {
-    // each wrapper carries pointer depth, so the scroll movement goes on a second wrapper created here
-    var el = $(o[0]), shell = document.createElement('div');
-    shell.style.cssText = 'will-change:transform';
-    while (el.firstChild) shell.appendChild(el.firstChild);
-    el.appendChild(shell);
-    var vars = Object.assign({ duration: 1 }, o[1]);
-    tl.to(shell, vars, 0);
-  });
-  tl.to('.hero-copy', { scale: 0.86, opacity: 0, duration: 0.55, ease: 'none' }, 0.4)
-    .to('.scroll-cue', { opacity: 0, duration: 0.1 }, 0)
-    .to('.glow', { scale: 1.6, opacity: 0.25, duration: 1, ease: 'none' }, 0);
+  /* hero: headline first, then the three service cards land one by one */
+  gsap.from('.hero-copy h1 span', { yPercent: 70, opacity: 0, duration: 1, ease: 'power4.out', stagger: 0.12, delay: 0.1 });
+  gsap.from('.hero-copy .eyebrow, .hero-copy .lede', { y: 24, opacity: 0, duration: 0.8, ease: 'power3.out', stagger: 0.1, delay: 0.4 });
+  gsap.from('.hero .svc', { y: 120, opacity: 0, rotation: function (i) { return [-6, 3, 7][i]; }, duration: 1.1, ease: 'back.out(1.3)', stagger: 0.14, delay: 0.5, clearProps: 'transform,opacity' });
 
   /* works: preview rises and settles, the person lifts out of the frame as it passes */
   $$('.work').forEach(function (w) {
